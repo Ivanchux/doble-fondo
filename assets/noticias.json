@@ -1,56 +1,246 @@
 {
-  "updated": "2026-12-03T09:43:49Z",
-  "count": 5,
+  "updated": "2026-12-04T07:03:10Z",
+  "count": 24,
   "items": [
     {
-      "title": "Núñez, sobre el informe de la UCO: «Me provoca mucha pena como demócrata»",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/nunez-sobre-informe-uco-provoca-pena-democrata-20261203101013-nt.html",
-      "desc": "El presidente del Partido Popular de Castilla-La Mancha, Paco Núñez , ha reconocido sentir «mucha pena como demócrata» tras conocerse que la Unidad Central Operativa (UCO) de la Guardia Civil ha pedido investigar a Pedro Sánchez por su «papel relevante» en la ",
-      "date": "Thu, 03 Dec 2026 10:10:13 +0100",
+      "title": "Herido grave un hombre de 35 años tras verse envuelto en una pelea en Leganés",
+      "link": "https://www.abc.es/espana/madrid/herido-grave-hombre-anos-tras-verse-envuelto-20261204074641-nt.html",
+      "desc": "Un hombre de 35 años ha resultado herido de gravedad este jueves por la noche tras verse envuelto en una pelea en la vía pública en el municipio madrileño de Leganés, según ha informado a Europa Press Emergencias 112 Comunidad de Madrid. El suceso ha tenido lu",
+      "date": "Fri, 04 Dec 2026 07:46:41 +0100",
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
-      "caso": "gen"
+      "caso": "other"
     },
     {
-      "title": "Mauritania confirma la muerte de una niña en el rescate de un cayuco con 177 personas a bordo",
-      "link": "https://www.abc.es/espana/canarias/mauritania-confirma-muerte-nina-rescate-cayuco-177-20261203092919-nt.html",
-      "desc": "La Guardia Costera mauritana ha confirmado la muerte de una niña tras el rescate de un cayuco con 177 personas a bordo. Se trata de una operación que tuvo lugar el 28 de noviembre y que, precisa, coincide con la fecha en la que se ha publicado en redes sociale",
-      "date": "Thu, 03 Dec 2026 09:29:20 +0100",
+      "title": "Paula (90 años), carnicera jubilada en Almonaster la Real: «Quedamos tres en el pueblo, vengo a tomar café al bar y está vacío»",
+      "link": "https://www.abc.es/espana/andalucia/huelva/paula-anos-carnicera-jubilada-almonaster-real-quedamos-20261204073122-nts.html",
+      "desc": "Paula, vecina de Almonaster la Real, ya no tiene que bajar cada mañana a trabajar. Sin embargo, a sus 90 años, sigue acercándose cada día a la carnicería Casa Llanes , el negocio al que ha dedicado prácticamente toda su vida. Entre sus paredes permanecen las c",
+      "date": "Fri, 04 Dec 2026 07:31:23 +0100",
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
-      "caso": "gen"
+      "caso": "other"
     },
     {
-      "title": "La UCO da el pistoletazo de salida para llevar a Sánchez ante los tribunales",
-      "link": "https://www.lavanguardia.com/politica/20261203/11699360/uco-da-pistoletazo-salida-llevar-sanchez-tribunales.html",
-      "desc": "Los agentes piden al juez iniciar una investigación contra el presidente en funciones",
-      "date": "03 Dec 2026 00:05:00 +0100",
+      "title": "La San Silvestre Toledana modifica su recorrido y no pasará este año por Santa Teresa",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/deportes/san-silvestre-toledana-modifica-recorrido-pasara-ano-20261203073005-nt.html",
+      "desc": "La San Silvestre Toledana presenta este año una novedad en su recorrido con la supresión del paso por la calle México, en el barrio de Santa Teresa, y su enlace con la avenida de la Reconquista. Al parecer, era frecuente que algunos espectadores de esta zona d",
+      "date": "Fri, 04 Dec 2026 07:30:05 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Una revolución industrial: cómo la química verde sustituye a los combustibles fósiles",
+      "link": "https://www.abc.es/espana/andalucia/huelva/revolucion-industrial-quimica-verde-sustituye-combustibles-fosiles-20261204072402-nts.html",
+      "desc": "En el polo industrial de Huelva, una transformación silenciosa pero de escala histórica está redefiniendo la manera en que fabricamos desde acero hasta el combustible que impulsa un avión. Durante décadas, la descarbonización se asoció casi en exclusiva con en",
+      "date": "Fri, 04 Dec 2026 07:24:02 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Mercadona confirma el origen de las mandarinas que vende este año en sus supermercados",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/mercadona-confirma-origen-mandarinas-vende-ano-supermercados-20261201092603-nt.html",
+      "desc": "Mercadona ha desvelado a petición de sus clientes el origen de las mandarinas que vende este año en sus supermercados . La cadena de distribución valenciana ha confirmado que desde el pasado mes de octubre hasta finales de junio, el producto es 100% nacional. ",
+      "date": "Fri, 04 Dec 2026 07:04:13 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Día de las personas con discapacidad: «No soy capaz de recordar casi nada, pero el nacimiento de mi hijo no lo he olvidado»",
+      "link": "https://www.abc.es/espana/andalucia/dia-personas-discapacidad-capaz-recordar-nacimiento-hijo-20261204070314-nts.html",
+      "desc": "Leticia López no recuerda apenas nada de lo que hizo por la mañana o de la conversación que entabló hace cinco minutos ni con quién, pero hay algo que su memoria sí que ha retenido: el nacimiento de su hijo Gonzalo. «Las cosas del corazón sí que se me quedan»,",
+      "date": "Fri, 04 Dec 2026 07:03:14 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Feria del Automóvil de Valencia del 4 al 6 de diciembre: ubicación, horarios y cómo llegar",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/feria-automovil-valencia-diciembre-ubicacion-horarios-llegar-20261204065100-nt.html",
+      "desc": "La Feria del Automóvil de València ha propuesto novedades para esta 28ª edición: electrificación, los nuevos SUV, las tecnologías híbridas, los modelos de altas prestaciones y las nuevas propuestas de movilidad protagonizarán la oferta que se celebrará del 4 a",
+      "date": "Fri, 04 Dec 2026 06:51:00 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Cortes de tráfico en Valencia por el Maratón a partir de este viernes 4 de diciembre",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/cortes-trafico-valencia-maraton-partir-viernes-diciembre-20261204132941-nt.html",
+      "desc": "La ciudad de Valencia celebra el Maratón este 6 de diciembre, la prueba reina del running en un circuito considerado una de las más llanas del mundo . El Ayuntamiento ha preparado un dispositivo especial de tráfico para la celebración de la 46 edición, que com",
+      "date": "Fri, 04 Dec 2026 06:50:45 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Mercadona confirma el origen de los limones que vende este año en sus supermercados",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/mercadona-confirma-origen-limones-vende-ano-supermercados-20261204065030-nt.html",
+      "desc": "Los limones que vende Mercadona en sus supermercados tiene, durante la mayor parte del año, sello español. La cadena de distribución presidida por Juan Roig apuesta por la producción nacional para abastecer sus lineales de fruta y verdura y concentra sus compr",
+      "date": "Fri, 04 Dec 2026 06:50:31 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Huangluo, la aldea china donde las mujeres tienen el pelo más largo del mundo",
+      "link": "https://www.lavanguardia.com/magazine/viajes/20261204/11699166/huangluo-aldea-china-mujeres-pelo-mas-mundo.html",
+      "desc": "Las mujeres Yao se cortan el pelo una sola vez al cumplir 18 años",
+      "date": "04 Dec 2026 06:30:16 +0100",
       "source": "La Vanguardia",
       "color": "#8e44ad",
       "feedId": "LaVanguardia",
-      "caso": "gen"
+      "caso": "other"
     },
     {
-      "title": "La UCO atribuye el caso Leire a Sánchez, que niega su participación",
-      "link": "https://www.lavanguardia.com/politica/20261202/11699322/sanchez-niega-acusaciones-uco-critica-haber-sido-investigado-ninguna-garantia-control.html",
-      "desc": "El presidente del Gobierno en funciones advierte que es “muy peligroso que se puedan realizar inferencias de evidente matiz acusatorio sobre la base de hechos falsos o no contrastados”",
-      "date": "02 Dec 2026 19:45:39 +0100",
+      "title": "La Fiscalía pide escuchar a Cerdán antes de decidir sobre Sánchez",
+      "link": "https://www.lavanguardia.com/politica/20261204/11700410/fiscalia-pide-escuchar-cerdan-decidir-sobre-sanchez.html",
+      "desc": "Anticorrupción ralentiza la petición de la UCO de abrir una investigación al presidente",
+      "date": "04 Dec 2026 06:18:03 +0100",
       "source": "La Vanguardia",
       "color": "#8e44ad",
       "feedId": "LaVanguardia",
       "caso": "lei"
     },
     {
-      "title": "Todas las claves sobre el caso Leire",
-      "link": "https://www.lavanguardia.com/politica/20261202/11699140/todas-claves-sobre-caso-leire.html",
-      "desc": "La trama nació presuntamente para desacreditar a jueces, fiscales y policías, pero las pesquisas han llevado a investigar también posibles mordidas y amaños de contratos públicos y a poner en entredicho las cuentas del PSOE",
-      "date": "02 Dec 2026 16:34:16 +0100",
+      "title": "El PP da por hecho que Vox entrará en el Gobierno",
+      "link": "https://www.lavanguardia.com/politica/20261204/11700321/pp-da-hecho-vox-entrara-gobierno.html",
+      "desc": "Feijóo y Abascal se reúnen para dar a España un ejecutivo “lo antes posible”",
+      "date": "04 Dec 2026 06:00:00 +0100",
       "source": "La Vanguardia",
       "color": "#8e44ad",
       "feedId": "LaVanguardia",
-      "caso": "lei"
+      "caso": "other"
+    },
+    {
+      "title": "PP y Vox van a por todas",
+      "link": "https://www.lavanguardia.com/opinion/20261204/11700391/pp-vox-todas.html",
+      "desc": "Ambos partidos quieren que la ciudadanía perciba desde el primer momento que habrá un gran cambio político",
+      "date": "04 Dec 2026 06:00:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "EE.UU., China y Rusia se preparan para la guerra en el espacio",
+      "link": "https://www.lavanguardia.com/internacional/20261204/11699079/ee-uu-china-rusia-preparan-guerra-espacio.html",
+      "desc": "La revelación de que Pekín está probando armas en órbita evidencia la pugna entre las tres potencias",
+      "date": "04 Dec 2026 06:00:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Dinamarca y los Países Bajos se acercan al ‘paraguas’ nuclear francés",
+      "link": "https://www.lavanguardia.com/internacional/20261204/11700289/dinamarca-paises-bajos-acercan-paraguas-nuclear-frances.html",
+      "desc": "La oferta de la “disuasión avanzada” hecha por Macron se está concretando con los socios europeos",
+      "date": "04 Dec 2026 06:00:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Estos son los mejores 26 autores jóvenes de la literatura en español",
+      "link": "https://www.lavanguardia.com/cultura/20261204/11700157/26-autores-jovenes-literatura-espanol-lista-fil-guadalajara.html",
+      "desc": "La FIL selecciona a 26 escritores en castellano menores de 41 años, entre ellos tres españoles",
+      "date": "04 Dec 2026 06:00:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "España, el cuarto país de la UE con más pérdidas económicas por el clima extremo este año",
+      "link": "https://www.lavanguardia.com/natural/cambio-climatico/20261204/11700126/costo-bolsillo-europeos-verano-olas-calor-sequias-e-inundaciones.html",
+      "desc": "Cerca de dos tercios de las regiones de la UE se vieron afectadas por fenómenos meteorológicos extremos en el verano de 2026",
+      "date": "04 Dec 2026 06:00:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "El pastor asesino de Kenia que obligó a 430 seguidores a morir de hambre",
+      "link": "https://www.lavanguardia.com/internacional/20261204/11697382/pastor-asesino-apocalipsis.html",
+      "desc": "Condenan al líder de una secta que prometía el encuentro con Jesucristo a través del ayuno&nbsp;",
+      "date": "04 Dec 2026 06:00:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "El odio que nos fabrican: tres miradas a la polarización",
+      "link": "https://www.lavanguardia.com/vivo/psicologia-salud-mental/20261204/11699849/odio-fabrican-tres-miradas-polarizacion.html",
+      "desc": "Un biólogo amenazado por la DANA, un politólogo que analiza cómo el miedo destruye la democracia y un filósofo que busca en Oriente lo que Occidente ha perdido: tres voces para entender el mal de nuestra época",
+      "date": "04 Dec 2026 06:00:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Restricciones a los camiones en la AP-7 por la operación salida del puente de diciembre",
+      "link": "https://www.lavanguardia.com/local/catalunya/20261204/11699836/trafico-carreteras-cortes-trenes-rodalies-accesos-barcelona-cataluna-viernes-4-diciembre-en-directo.html",
+      "desc": "Sigue en directo, minuto a minuto, toda la última hora del estado del tráfico y los transportes en Catalunya",
+      "date": "04 Dec 2026 05:55:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Pablo Motos, sobre su infancia en un pueblo de Valencia: «Me pasaba la vida intentando hacer algo malo. Incendié dos veces la casa de mis padres»",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/pablo-motos-sobre-infancia-pueblo-valencia-pasaba-20261204054500-nt.html",
+      "desc": "Mucho antes de ponerse delante de las cámaras y convertirse en una de las figuras más populares de la televisión, Pablo Motos también fue un niño. Nacido en Requena el 31 de agosto de 1965 en Requena, un pueblo de Valencia , el presentador de 'El Hormiguero' p",
+      "date": "Fri, 04 Dec 2026 05:45:38 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Encendido de luces de Navidad en San Sebastián hoy: a qué hora es, calles iluminadas, dónde están los árboles y los belenes",
+      "link": "https://www.abc.es/espana/pais-vasco/encendido-luces-navidad-san-sebastian-hoy-hora-20261204050000-nt.html",
+      "desc": "Este viernes, 4 de diciembre, se encienden las luces de Navidad en San Sebastián . Como es costumbre, cerca del puente de la Constitucion y la Inmaculada se celebra la inauguración del alumbrado navideño en la ciudad, una cita que vecinos, familias y turistas ",
+      "date": "Fri, 04 Dec 2026 05:00:21 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Encendido de las luces de Navidad en Segovia 2026: horario, calles iluminadas, árboles y belenes",
+      "link": "https://www.abc.es/espana/castilla-leon/encendido-luces-navidad-segovia-2026-horario-calles-20261204050000-nt.html",
+      "desc": "La Navidad llega este viernes 4 de diciembre a Segovia . La ciudad dará la bienvenida a las fiestas con una iluminación que volverá a transformar sus calles y plazas, con el Acueducto como gran protagonista. Allí regresará el Pórtico de la Navidad, acompañado ",
+      "date": "Fri, 04 Dec 2026 05:00:14 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Encendido de las luces de Navidad en La Coruña 2026: fecha, horarios y calles iluminadas",
+      "link": "https://www.abc.es/espana/galicia/encendido-luces-navidad-coruna-2026-fecha-horarios-20261204050011-nt.html",
+      "desc": "La Coruña ultima los preparativos para dar la bienvenida a la Navidad de 2026. Desde hace varias semanas, los operarios trabajan en la instalación de los adornos que iluminarán las calles y plazas de la ciudad durante las fiestas. Este año, el Ayuntamiento ha ",
+      "date": "Fri, 04 Dec 2026 05:00:11 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
     }
   ]
 }
