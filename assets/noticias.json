@@ -1,7 +1,147 @@
 {
-  "updated": "2026-12-18T20:16:39Z",
+  "updated": "2026-12-19T00:59:16Z",
   "count": 24,
   "items": [
+    {
+      "title": "Andalucía mantendrá los vuelos extraordinarios con Madrid pese a la reapertura de la Alta Velocidad",
+      "link": "https://www.abc.es/espana/andalucia/andalucia-mantendra-vuelos-extraordinarios-madrid-pese-reapertura-20261219012253-nts.html",
+      "desc": "Adif restableció la línea de Alta Velocidad Madrid-Sevilla ayer jueves 17 de diciembre después de 50 días de obras y comprobaciones tras el gravísimo accidente de Urda (Toledo). Desde aquella fatídica mañana del 28 de octubre, Andalucía quedó descolgada del re",
+      "date": "Sat, 19 Dec 2026 01:22:53 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La playlist del final de Sánchez",
+      "link": "https://www.abc.es/espana/playlist-final-sanchez-20261219012205-nt.html",
+      "desc": "La historia de Pedro Sánchez ha perseguido la leyenda: desde el primer secretario general elegido por la militancia, al David que derribó al Goliath del aparato de Ferraz y, ahora, al Cid Campeador que aún puede ganar batallas después de muerto. Pero el relato",
+      "date": "Sat, 19 Dec 2026 01:22:05 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+      "link": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+      "desc": "El procedimiento que acaba de iniciar la Fiscalía Europea para despejar si Vox pudo desviar fondos comunitarios destinados a la actividad del grupo en el Parlamento Europeo a otros menesteres relacionados con el partido, lo que implicaría haber incurrido en de",
+      "date": "Sat, 19 Dec 2026 01:21:55 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Ola de ciberataques en España: «Con la IA los hackers están explotando todas las vulnerabilidades»",
+      "link": "https://www.abc.es/espana/ola-ciberataques-espana-ia-hackers-explotando-vulnerabilidades-20261219011936-nt.html",
+      "desc": "La guerra digital ya no se libra con ejércitos de programadores tras pantallas oscuras en sótanos lejanos. Hoy, las trincheras de la ciberseguridad se defienden contra máquinas que no duermen, no se equivocan por cansancio y escanean miles de puertas a la vez ",
+      "date": "Sat, 19 Dec 2026 01:19:36 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El negocio de un policía de la Audiencia Nacional: vender datos privados a criminales",
+      "link": "https://www.abc.es/espana/anatomia-mercado-negro-datos-policiales-audiencia-nacional-20261219011814-nt.html",
+      "desc": "La Fiscalía Provincial de Madrid ha detallado en un extenso escrito los indicios criminales contra un policía destinado en la Audiencia Nacional que estuvo durante años cobrando por presuntamente consultar datos internos del Cuerpo. ABC ha tenido acceso al doc",
+      "date": "Sat, 19 Dec 2026 01:18:14 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "gen"
+    },
+    {
+      "title": "El Colegio Decroly de Chamberí, ante su posible salvación: hay inversores dispuestos a evitar el cierre del centro centenario",
+      "link": "https://www.abc.es/espana/madrid/colegio-decroly-inversores-dispuestos-seguir-negocio-20261219005716-nt.html",
+      "desc": "A las puertas de la Navidad, todo apunta a que los casi 700 alumnos y 110 profesionales del centenario Decroly se irán de vacaciones con la incertidumbre de saber si el próximo año podrán tomarse las uvas en este colegio situado en el corazón de Chamberí. Desd",
+      "date": "Sat, 19 Dec 2026 00:57:16 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La red de camellos invisibles que mezclaban drogas y fármacos para venderlas a través de 'lockers'",
+      "link": "https://www.abc.es/espana/madrid/red-camellos-invisibles-mezclaban-drogas-farmacos-venderlas-20261219005647-nt.html",
+      "desc": "Utilizaban identidades y direcciones falsas, teléfonos de prepago y redes virtuales privadas (VPN). También aplicaciones de mensajería encriptada, a través de las cuales contactaban con los clientes, y taquillas tipo ‘lockers’, de tal forma que la entrega y la",
+      "date": "Sat, 19 Dec 2026 00:56:47 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Calma tensa y nostalgia en Cibeles ante las quinielas del nuevo gobierno: «Feijóo y Almeida tienen una gran sintonía»",
+      "link": "https://www.abc.es/espana/madrid/calma-tensa-nostalgia-cibeles-ante-quinielas-nuevo-20261219005638-nt.html",
+      "desc": "Los que conocen bien al alcalde de Madrid, José Luis Martínez-Almeida, le ven estas últimas dos semanas más meditabundo que de costumbre. Incluso introvertido. Y eso que los últimos días gran parte de sus apariciones públicas han sido inauguraciones más que es",
+      "date": "Sat, 19 Dec 2026 00:56:38 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El simbólico diciembre del 2026",
+      "link": "https://www.lavanguardia.com/opinion/20261219/11712384/simbolico-diciembre-2026.html",
+      "desc": "",
+      "date": "19 Dec 2026 00:30:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Un decreto ley muy forzado",
+      "link": "https://www.lavanguardia.com/opinion/20261219/11712454/decreto-ley-forzado.html",
+      "desc": "El Gobierno quiere aprovechar su probable mayoría en la diputación permanente para otra prórroga",
+      "date": "19 Dec 2026 00:05:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Fernández Díaz y la operación Catalunya",
+      "link": "https://www.lavanguardia.com/politica/20261219/11712305/fernandez-diaz-operacion-catalunya.html",
+      "desc": "",
+      "date": "19 Dec 2026 00:05:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Luigi Mangione, condenado a 35 años de prisión por el asesinato de un ejecutivo",
+      "link": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html",
+      "desc": "El acusado disparó a quemarropa a&nbsp;Brian Thompson para llamar la atención sobre las compañías de seguros médicos",
+      "date": "18 Dec 2026 22:35:22 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "El Córdoba CF quiere recuperar el vuelo ante la Real Sociedad B para despedir el año en play off",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-quiere-recuperar-vuelo-ante-real-sociedad-20261218220505-nts.html",
+      "desc": "El Córdoba CF tiene una última oportunidad para marcharse de vacaciones con la ilusión de verse entre los seis primeros de Segunda División. Después de que el Castellón pusiera fin a su mejor racha de la temporada, el conjunto blanquiverde visitará este sábado",
+      "date": "Fri, 18 Dec 2026 22:05:05 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Carles Puigdemont se emociona en su regreso a Girona",
+      "link": "https://www.lavanguardia.com/politica/20261218/11712387/carles-puigdemont-emociona-regreso-girona.html",
+      "desc": "Entre 1.800 y 2.000 personas se han congregado esta tarde en la plaza del Vi y le han recibido con gritos de “president”",
+      "date": "18 Dec 2026 21:01:48 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
     {
       "title": "Archivada la causa en España contra Alejandro Betancourt, el intermediario del petróleo venezolano y EE.UU.",
       "link": "https://www.abc.es/espana/archivada-causa-espana-alejandro-betancourt-intermediario-petroleo-20261218205509-nt.html",
@@ -83,9 +223,9 @@
       "caso": "other"
     },
     {
-      "title": "Una operación de la Guardia Civil contra el robo de cable de cobre en Córdoba deja, por ahora, un detenido",
+      "title": "Una operación de la Guardia Civil contra el robo de cable de cobre en Córdoba deja cuatro detenidos",
       "link": "https://www.abc.es/espana/andalucia/cordoba/operacion-guardia-civil-robo-cable-cobre-cordoba-20261218192545-nts.html",
-      "desc": "Operación en marcha este viernes contra el robo de cable de cobre de la Guardia Civil de Córdoba en la zona del camino Carbonell de la capital. Según ha informado la Benemérita, está realizando registros en dicho zona. Fruto de ellos, los agentes ha procedido ",
+      "desc": "Operación este viernes contra el robo de cable de cobre de la Guardia Civil de Córdoba en la zona del camino Carbonell de la capital. Según ha informado la Benemérita, ha realizado registros en dicho zona. Fruto de ellos, los agentes han procedido a detener a ",
       "date": "Fri, 18 Dec 2026 19:25:45 +0100",
       "source": "ABC",
       "color": "#c0392b",
@@ -100,146 +240,6 @@
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Más de 1.200 estudiantes se han formado en 2026 en el Hospital Universitario de Cuenca",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/1200-estudiantes-formado-2026-hospital-universitario-cuenca-20261218191841-nt.html",
-      "desc": "El vicepresidente primero del Gobierno de Castilla-La Mancha, José Luis Martínez Guijarro, ha informado de que más de 1.200 estudiantes y futuros profesionales que se están formando en el Hospital Universitario de Cuenca a lo largo de su primer año en funciona",
-      "date": "Fri, 18 Dec 2026 19:18:42 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Mark Elder pone en el punto más alto la tradición operística de 'Lohengrin' en Valencia",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/mark-elder-pone-punto-alto-tradicion-operistica-20261218190718-nt.html",
-      "desc": "Nunca es demasiado pronto para programar a Wagner en un teatro recién inaugurado, pero recuerdo todavía aquellas funciones inolvidables de 'Parsifal' bajo la dirección de Lorin Maazel o de la no menos memorable 'Tetralogía' dirigida por Zubin Mehta en la que l",
-      "date": "Fri, 18 Dec 2026 19:12:05 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Renfe sufrió un ciberataque el pasado viernes y confirma que se robaron datos de usuarios",
-      "link": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html",
-      "desc": "No consta que se hayan visto afectados datos de tarjetas bancarias ni números de documentos oficiales de identidad de los clientes",
-      "date": "18 Dec 2026 19:07:18 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Moncloa envía a PP y Vox 2.200 páginas con información sobre Gibraltar, Ceuta y otros asuntos que reclamó Feijóo",
-      "link": "https://www.abc.es/espana/moncloa-envia-pp-vox-2200-folios-informacion-20261218190620-nt.html",
-      "desc": "El Gobierno mueve ficha un día después de que las delegaciones encargadas de gestionar el traspaso de poderes se sentaran a la mesa. Y después de que el PP volviera a reprochar a Moncloa que sus representantes salían de la reunión sin un solo papel en la mano.",
-      "date": "Fri, 18 Dec 2026 19:06:21 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Rebeca Arroyo deja la dirección de la Fundación Siglo por motivos personales y será sustituida por Pedro Casado",
-      "link": "https://www.abc.es/espana/castilla-leon/rebeca-arroyo-deja-direccion-fundacion-siglo-motivos-20261218190610-nt.html",
-      "desc": "La directora de la Fundación Siglo para el Turismo y las Artes de Castilla y León, Rebeca Arroyo, ha presentado su dimisión por motivos personales y familiares, una solicitud de cese que ha sido aceptada este viernes por el Patronato de la entidad, que estará ",
-      "date": "Fri, 18 Dec 2026 19:06:10 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Navidad con tiempo estable y suave y Año Nuevo pasado por agua en Castilla y León",
-      "link": "https://www.abc.es/espana/castilla-leon/navidad-tiempo-estable-suave-ano-nuevo-pasado-20261218190558-nt.html",
-      "desc": "Tiempo «estable», con cielos «poco nubosos» . Así será, meteorológicamente hablando, la Nochebuena y Navidad en Castilla y León . Al menos, según las previsiones de la Agencia Estatal de Meteorología (Aemet), que de acuerdo los modelos que manejan estiman que ",
-      "date": "Fri, 18 Dec 2026 19:05:58 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Dos partidos de sanción en la Copa para João Cancelo",
-      "link": "https://www.lavanguardia.com/deportes/fc-barcelona/20261218/11712354/dos-partidos-sancion-copa-joao-cancelo.html",
-      "desc": "El portugués no podrá jugar los octavos ni unos hipotéticos cuartos tras su expulsión en Zaragoza",
-      "date": "18 Dec 2026 19:05:30 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Diez detenidos por presunto fraude de 21 millones de IVA en una operación de la Fiscalía Europea",
-      "link": "https://www.abc.es/espana/detenidas-diez-personas-operacion-fiscalia-europea-presunto-20261218190450-nt.html",
-      "desc": "La Unidad Central Operativa (UCO) de la Guardia Civil ha detenido a diez personas en el marco de una investigación de la Fiscalía Europea (EPPO) relacionada con una presunta red criminal que habría defraudado 21 millones en concepto de IVA. Se realizaron 20 re",
-      "date": "Fri, 18 Dec 2026 19:04:51 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "gen"
-    },
-    {
-      "title": "Última hora sobre la actualidad política, en directo: negociaciones de PP y Vox para formar Gobierno y traspaso de poderes entre Pedro Sánchez y Feijóo hoy",
-      "link": "https://www.abc.es/espana/ultima-hora-sobre-actualidad-politica-directo-negociaciones-pp-vox-20261216112606-di.html",
-      "desc": "Sigue en directo la última hora de la actualidad política sobre Pedro Sánchez , presidente del Gobierno en funciones, y Alberto Nuñez Feijóo y todo sobre las negociaciones entre PP y Vox para formar Gobierno hoy.",
-      "date": "Fri, 18 Dec 2026 19:01:29 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Más nieve y buenas perspectivas en Sierra Nevada de cara a la inminente Navidad",
-      "link": "https://www.abc.es/espana/andalucia/granada/nieve-buenas-perspectivas-sierra-nevada-cara-inminente-20261218190046-nts.html",
-      "desc": "La situación tampoco es que sea como para tirar cohetes, pero al menos el panorama es algo más halagüeño que días atrás. A lo largo del jueves 17 de diciembre nevó en la estación invernal de Sierra Nevada y eso ha hecho que se acumulen algunos centímetros en z",
-      "date": "Fri, 18 Dec 2026 19:00:46 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La Diputación de Ciudad Real recurrirá la resolución sobre el pliego de Fenavin, pero mantendrá la fecha para 2028",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/diputacion-ciudad-real-recurrira-resolucion-sobre-pliego-20261218185913-nt.html",
-      "desc": "El presidente de la Diputación de Ciudad Real, Miguel Ángel Valverde, ha anunciado este viernes que ha dado instrucciones para recurrir la resolución del Tribunal Administrativo Central de Recursos Contractuales (TACRC) sobre el pliego de contratación de la Fe",
-      "date": "Fri, 18 Dec 2026 18:59:13 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Anticorrupción pide 43 años de cárcel para el cuñado de Rita Barberá por el caso Azud",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/anticorrupcion-pide-anos-carcel-cunado-rita-barbera-20261218185648-nt.html",
-      "desc": "La Fiscalía Anticorrupción solicita 43 años de prisión para el abogado José María Corbín -cuñado de la que fuera alcaldesa de Valencia Rita Barberá- por el conocido como caso Azud, que gira en torno al presunto cobro de comisiones irregulares en adjudicaciones",
-      "date": "Fri, 18 Dec 2026 18:56:48 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Japón entierra el pacifismo de posguerra con su nueva doctrina de rearme",
-      "link": "https://www.lavanguardia.com/internacional/20261218/11712037/japon-entierra-pacifismo-posguerra-nueva-doctrina-rearme.html",
-      "desc": "Takaichi adelanta un año la revisión quinquenal de la seguridad nacional para consagrar el aumento de gasto",
-      "date": "18 Dec 2026 17:46:36 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Jesús López Terradas, relojero de la Puerta del Sol: “Cada semana tenemos que venir al reloj”",
-      "link": "https://www.lavanguardia.com/videos/claves-del-dia/20261218/11712262/jesus-lopez-terradas-relojero-puerta-sol-estaremos-coman-uvas-tranquilamente-casa.html",
-      "desc": "Uno de los tres responsables del mantenimiento del emblemático reloj madrileño desvela en ‘Claves del día’ los secretos de su funcionamiento y cómo vive la noche en la que millones de españoles están pendientes de sus engranajes",
-      "date": "18 Dec 2026 17:17:34 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
       "caso": "other"
     }
   ]
