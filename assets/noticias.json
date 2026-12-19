@@ -1,245 +1,245 @@
 {
-  "updated": "2026-12-19T18:01:15Z",
+  "updated": "2026-12-19T22:43:25Z",
   "count": 24,
   "items": [
     {
+      "title": "El Barça va como una moto y avasalla con todo",
+      "link": "https://www.lavanguardia.com/deportes/fc-barcelona/20261219/11712813/barca-moto-avasalla.html",
+      "desc": "El conjunto barcelonista doblega a la Real Sociedad con rotundidad pese a jugar con diez más de medio partido",
+      "date": "19 Dec 2026 23:03:31 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Vox denuncia un intento de asalto a su sede de Barcelona por parte de dos encapuchados",
+      "link": "https://www.abc.es/espana/cataluna/vox-denuncia-intento-asalto-sede-barcelona-parte-20261219224753-nt.html",
+      "desc": "Vox ha denunciado este sábado un intento de asalto a su sede de Barcelona por parte de dos individuos encapuchados que han provocado daños en la persiana metálica que protege el acceso a las dependencias del partido, situadas en el distrito de Sarrià-Sant Gerv",
+      "date": "Sat, 19 Dec 2026 22:47:54 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Iván Ania despide el 2026 con ambición: «Estaría contento si nos vamos con la sensación de que pudo haber sido mejor»",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/ivan-ania-despide-2026-ambicion-contento-vamos-20261219224201-nts.html",
+      "desc": "La decepción por los dos puntos que dejó escapar el Córdoba CF ante la Real Sociedad B (2-2) no empaña el buen sabor de boca con el que Iván Ania despide el 2026. El técnico asturiano hizo balance de un año tras el duelo en Zubieta en el que el conjunto blanqu",
+      "date": "Sat, 19 Dec 2026 22:42:01 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Noche de homenajes y reacciones: Puigdemont, Cubarsí, Márquez y el recuerdo de Maragall",
+      "link": "https://www.lavanguardia.com/deportes/futbol/20261219/11712949/noche-homenajes-reacciones-camp-nou-barca-real-sociedad-puigdemont-cubarsi-marquez-recuerdo-maragall.html",
+      "desc": "El Spotify Camp Nou recibe a Puigdemont al son del 'Cant de la Senyera', Cubarsí entrega el Golden Boy y Márquez realiza el saque de honor",
+      "date": "19 Dec 2026 22:27:28 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "La borrasca Diane activa los primeros avisos por nieve en varios puntos de Andalucía: estas son las zonas afectadas",
+      "link": "https://www.abc.es/espana/andalucia/borrasca-diane-activa-primeros-avisos-nieve-varios-20261219220922-nts.html",
+      "desc": "La borrasca Diane continuará complicando la situación meteorológica en Andalucía durante este fin de semana. La comunidad afrontará una jornada de domingo marcada por numerosos avisos meteorológicos, entre ellos los primeros por nevadas de la temporada en dist",
+      "date": "Sat, 19 Dec 2026 22:09:23 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Una mujer resulta herida en Barcelona al caer parte de un escenario de la Sagrada Familia por el viento",
+      "link": "https://www.abc.es/espana/cataluna/mujer-resulta-herida-barcelona-caer-parte-escenario-20261219215732-nt.html",
+      "desc": "Una mujer ha resultado herida leve en Barcelona después de que una fuerte racha de vento derribara una pantalla y arrastrara vallas perimetrales y carpas en la Sagrada Familia este sábado sobre las 18.30 horas. La Basílica iba a albergar un espectáculo de ilum",
+      "date": "Sat, 19 Dec 2026 21:57:32 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Las notas de los jugadores del Córdoba CF ante la Real Sociedad B: aprobados y suspensos",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/notas-jugadores-cordoba-ante-real-sociedad-aprobados-20261219212433-nts.html",
+      "desc": "Poco le duró al Córdoba CF la alegría de contar con todo a su favor para despedir el año con una victoria. El conjunto de Iván Ania tuvo que sobreponerse al tempranero tanto de Marchal y encontró en una acción a balón parado el remedio a sus problemas ofensivo",
+      "date": "Sat, 19 Dec 2026 21:24:34 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Carolina Alonso: «Si te caes, te levantas. Nunca hay que dejar de intentarlo»",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/carolina-alonso-caes-levantas-nunca-dejar-intentarlo-20261219211640-nt.html",
+      "desc": "Cuando Carolina Alonso decidió marcharse a estudiar a Madrid, su padre no estaba demasiado convencido de que aquella aventura fuera a durar mucho. «Dejadla, que en una semana está de vuelta», llegó a decir. Se equivocó. Carolina vivió y trabajó durante once añ",
+      "date": "Sat, 19 Dec 2026 21:16:40 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Así está el Córdoba CF en la clasificación tras el empate ante la Real Sociedad B",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-clasificacion-tras-empate-ante-real-sociedad-20261219210741-nts.html",
+      "desc": "El Córdoba CF echó por la borda la posibilidad de acabar el año con una sonrisa. Tras un comienzo gris, marcado por el gol de Marchal, el cuadro ribereño supo culminar la remontada antes del descanso gracias a Eder y Percan. Con todo a su favor, incluida la ex",
+      "date": "Sat, 19 Dec 2026 21:07:42 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Seis atletas recorren 175 kilómetros de Segovia a Toledo para visibilizar la ELA",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/deportes/seis-atletas-recorren-175-kilometros-segovia-toledo-20261219205033-nt.html",
+      "desc": "Seis corredores toledanos afrontan este fin de semana un reto deportivo y solidario de 175 kilómetros entre Segovia y Toledo para visibilizar la esclerosis lateral amiotrófica (ELA) y recaudar fondos destinados a la investigación de esta enfermedad. Los partic",
+      "date": "Sat, 19 Dec 2026 20:50:34 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El Córdoba CF se castiga a sí mismo y deja escapar dos puntos ante la Real Sociedad B (2-2)",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-castiga-deja-escapar-dos-puntos-ante-20261219204628-dis.html",
+      "desc": "Al Córdoba CF le entraron las prisas cuando más tiempo había tenido para sentenciar el encuentro ante la Real Sociedad B. Después de que Marchal castigara la dubitativa puesta en escena blanquiverde, Eder García y Diego Percan se encargaron de darle la vuelta ",
+      "date": "Sat, 19 Dec 2026 20:46:28 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Un herido leve al caer por el viento parte de un escenario en la Sagrada Familia",
+      "link": "https://www.lavanguardia.com/sucesos/20261219/11712922/herido-leve-barcelona-caer-viento-parte-escenario-sagrada-familia.html",
+      "desc": "El temporal obligó a suspender el espectáculo navideño de luz y música del templo",
+      "date": "19 Dec 2026 20:13:42 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "La banda sonora que afina el espíritu de la Navidad",
+      "link": "https://www.abc.es/espana/castilla-leon/banda-sonora-afina-espiritu-navidad-20261211200957-nt.html",
+      "desc": "Hay un tradicional refrán nórdico que «trabajas más que un coro de góspel», comenta riendo Mario del Campo, director de la Escuela Municipal de Simancas (Valladolid) y al frente del coro de góspel Good News desde que se creó, allá por el año 2001, como resulta",
+      "date": "Sat, 19 Dec 2026 20:09:57 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Un coche que circulaba en sentido contrario provoca dos accidentes con heridos en Málaga",
+      "link": "https://www.abc.es/espana/andalucia/malaga/coche-circulaba-sentido-contrario-provoca-dos-accidentes-20261219193731-nts.html",
+      "desc": "Un coche que circulaba en sentido contrario ha provocado dos accidentes con varios heridos este sábado en la A-357, a su paso por Málaga capital. Los hechos han tenido lugar minutos antes de las 16,30 horas, según han informado desde el sistema Emergencias 112",
+      "date": "Sat, 19 Dec 2026 19:37:31 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La gente",
+      "link": "https://www.abc.es/espana/castilla-leon/gente-20261218193621-nt.html",
+      "desc": "Por mucho que quienes gobiernan pueblos y naciones se sientan todopoderosos e inmanentes, cuando se trata de llenar la memoria son otros los asuntos que perduran. Si no, que se lo pregunten a las más de ocho mil personas que llenaron el jueves el Adolfo Suárez",
+      "date": "Sat, 19 Dec 2026 19:36:21 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "EE.UU. culpa a Rusia de las explosiones en la fábrica de municiones serbia, según el ‘New York Times’",
+      "link": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html",
+      "desc": "Funcionarios estadounidenses concluyen que detrás del incidente está el GRU, la agencia de espionaje militar rusa",
+      "date": "19 Dec 2026 19:35:49 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "NAVIDAD DE COPIA Y PEGA",
+      "link": "https://www.abc.es/espana/castilla-leon/ana-pedrero-navidad-copia-pega-20261219193520-nt.html",
+      "desc": "Hace unos años felicitar la Navidad era un hábito artesanal. Había que ir al estanco, elegir tarjeta, comprar sello y rechupetear; buscar un bolígrafo y dedicar unas líneas a quienes formaban parte de nuestra vida. Incluso dibujábamos nuestra propia postal, co",
+      "date": "Sat, 19 Dec 2026 19:35:20 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Barcelona - Real Sociedad: ¡Gran victoria azulgrana con un futbolista menos!",
+      "link": "https://www.lavanguardia.com/deportes/futbol/20261219/11712844/barcelona-real-sociedad-posibles-alineaciones-horario-partido-previa-laliga-ea-sports-directo.html",
+      "desc": "Sigue el minuto a minuto del encuentro de La Liga EA Sports, correspondiente a la jornada 17, que enfrenta al FC Barcelona frente a la Real Sociedad",
+      "date": "19 Dec 2026 19:28:32 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
+      "link": "https://www.lavanguardia.com/economia/20261219/11712913/red-sufre-ciberataque-asegura-detectado-filtracion-datos-personales.html",
+      "desc": "La entidad, encargada de impulsar la digitalización en España y gestionar los dominios de internet terminados en .es, continúa trabajando para garantizar la recuperación segura de los servicios afectados",
+      "date": "19 Dec 2026 19:24:44 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Un jubilado ruso fue el autor material del atentado contra oficiales ucranianos en Kyiv",
+      "link": "https://www.lavanguardia.com/internacional/20261219/11712902/jubilado-ruso-autor-material-atentado-oficiales-ucranianos-kyiv.html",
+      "desc": "Como consecuencia de la explosión murieron cuatro personas&nbsp;el pasado día 11, tres militares y el conductor de vehículo en el que viajaban&nbsp;",
+      "date": "19 Dec 2026 19:20:05 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Galicia seguirá en alerta roja hasta la tarde del domingo con olas de hasta 12 metros",
+      "link": "https://www.abc.es/espana/galicia/galicia-seguira-alerta-roja-tarde-domingo-olas-20261219191525-nt.html",
+      "desc": "El litoral gallego continuará en alerta roja por temporal costero buena parte del domingo, cuando toda la costa pasará a nivel naranja. Las franjas que más tardarán en salir del máximo nivel de aviso serán el oeste y el noroeste de A Coruña, que permanecerán h",
+      "date": "Sat, 19 Dec 2026 19:15:25 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "1-3: Gran golpe de mano del Toledo en Tarancón",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/deportes/gran-golpe-mano-toledo-tarancon-20261219185941-nt.html",
+      "desc": "El CD Toledo ha dado un importante golpe de mano en la lucha por el ascenso al imponerse por 1-3 al CD Tarancón este sábado. Los goles de Chabo, Nanclares y Gonzalo han dado la victoria a la escuadra verde, mientras que Paulinho ha sido el autor del tanto tara",
+      "date": "Sat, 19 Dec 2026 18:59:42 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El Córdoba Patrimonio paga muy caros sus errores ante Noia en un duelo directo por la permanencia (4-2)",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-patrimonio-paga-caros-errores-ante-noia-20261219185327-nts.html",
+      "desc": "El Córdoba Patrimonio de la Humanidad dio un paso atrás en su lucha por la permanencia al caer ante el Noia (4-2) en un duelo directo por eludir los puestos de descenso. Lejos de dar continuidad a las buenas sensaciones de la pasada jornada, los pupilos de Dav",
+      "date": "Sat, 19 Dec 2026 18:53:27 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
       "title": "El coraje del Cajasol Ángel Ximénez no basta para frenar al Caserío Ciudad Real (26-28)",
       "link": "https://www.abc.es/espana/andalucia/cordoba/coraje-cajasol-angel-ximenez-basta-frenar-caserio-20261219183918-nts.html",
-      "desc": "El Cajasol Ángel Ximénez se quedó a las puertas de poner fin al gran momento de forma del Caserío Ciudad Real. El conjunto pontanés exhibió una notable versión competitiva en el Alcalde Miguel Salas ante un rival que puso a prueba su resistencia durante los se",
+      "desc": "El Cajasol Ángel Ximénez se quedó a las puertas de poner fin al gran momento de forma del Caserío Ciudad Real (26-28). El conjunto pontanés exhibió una notable versión competitiva en el Alcalde Miguel Salas ante un rival que puso a prueba su resistencia durant",
       "date": "Sat, 19 Dec 2026 18:39:19 +0100",
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Sescam analiza los retos jurídicos de la inteligencia artificial en la gestión sanitaria",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/sescam-analiza-retos-juridicos-inteligencia-artificial-gestion-20261219183258-nt.html",
-      "desc": "La incorporación progresiva de la inteligencia artificial a la gestión sanitaria constituye uno de los nuevos retos jurídicos a los que se enfrenta el Servicio de Salud de Castilla-La Mancha (Sescam). Su aplicación ha sido uno de los asuntos abordados esta sem",
-      "date": "Sat, 19 Dec 2026 18:32:58 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La fábrica de chocolate de Willy Wonka abre en Málaga por Navidad",
-      "link": "https://www.abc.es/espana/andalucia/malaga/fabrica-chocolate-willy-wonka-abre-malaga-navidad-20261220181412-nts.html",
-      "desc": "Los Oompa Loompas no han hecho falta en la calle Manuel Rivadeneyra, en pleno casco antiguo de la Colonia de Santa Inés . Esta barriada malagueña ha abierto las puertas de una fábrica de chocolate , hecha a base de muchas manos vecinas, tijeras, pintura, ademá",
-      "date": "Sat, 19 Dec 2026 18:14:12 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Una 'Papanoelada' de un millar de motoristas \"para que ningún niño se quede sin juguetes\"",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/alicante/papanoelada-millar-motoristas-ningun-nino-quede-juguetes-20261219181331-nt.html",
-      "desc": "Un millar de motoristas han recorrido las calles de la ciudad de Alicante para que ningún niño se quede sin juguetes en esta Navidad, en una solidaria 'Papanoelada de recogida de artículos donados que luego se distribuyen en los hogares. En el cuarto año de la",
-      "date": "Sat, 19 Dec 2026 18:13:32 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Mañueco celebra que el Gobierno de Feijóo será una realidad «en las próximas semanas» y fija las municipales como próximo objetivo",
-      "link": "https://www.abc.es/espana/castilla-leon/manueco-celebra-gobierno-feijoo-realidad-proximas-semanas-20261219181127-nt.html",
-      "desc": "El presidente del Partido Popular de Castilla y León, Alfonso Fernández Mañueco, aseguró este sábado que el cambio político en España está próximo y que «pronto habrá un gobierno en España del Partido Popular que tendrá como presidente a Alberto Núñez Feijóo».",
-      "date": "Sat, 19 Dec 2026 18:12:32 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Un investigador de Google advierte del riesgo de “un Chernóbil de la IA” si no se pone un control",
-      "link": "https://www.lavanguardia.com/vida/20261219/11712879/investigador-google-advierte-riesgo-chernobil-ia-pone-control.html",
-      "desc": "Un exalto cargo de la unidad de inteligencia artificial, que trata de descifrar cómo opera autónomamente, de la compañía reflexiona&nbsp;tras producirse incidentes o ataques inesperados, sin aparente intervención humana",
-      "date": "19 Dec 2026 18:05:08 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Un restaurante como Papalote",
-      "link": "https://www.abc.es/espana/cataluna/salvador-sostres-restaurante-papalote-20261219180450-nt.html",
-      "desc": "Oxte es el único restaurante mexicano en París con una estrella en la guía Michelin. Es obra de los chefs Enrique Casarrubias y Mon Estrada, que ahora han abierto Papalote en Barcelona. Papalote más informal que Oxte. Es como Nobu pero sobre la cocina mexicana",
-      "date": "Sat, 19 Dec 2026 18:04:51 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El proyecto 'Somos tu memoria', de CMM, reconocido como Mejor Iniciativa Social de Forta",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/proyecto-memoria-cmm-reconocido-mejor-iniciativa-social-20261219180153-nt.html",
-      "desc": "Castilla-La Mancha Media (CMM) ha sido reconocida con el premio a la Mejor Iniciativa Social de la Federación de Organismos o Entidades de Radio y Televisión Autonómicos (Forta), en la primera edición de estos galardones, por 'Somos tu memoria', un proyecto qu",
-      "date": "Sat, 19 Dec 2026 18:01:53 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Un accidente entre dos vehículos en  Córdoba deja al menos a un conductor inconsciente",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/accidente-dos-vehiculos-cordoba-deja-conductor-inconsciente-20261219175410-nts.html",
-      "desc": "Una colisión entre dos vehículos registrada este sábado por la tarde en Córdoba ha movilizado a los servicios sanitarios y a varias patrullas de la Policía Local. Según ha podido saber ABC de fuentes del servicio de emergencias 112, el aviso se recibió en torn",
-      "date": "Sat, 19 Dec 2026 17:54:38 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Detenido en Valladolid por llevarse a la carrera de un supermercado tres cuartos de lechazo",
-      "link": "https://www.abc.es/espana/castilla-leon/detenido-valladolid-llevarse-carrera-supermercado-tres-cuartos-20261219175407-nt.html",
-      "desc": "La Policía Nacional ha detenido en Valladolid a un hombre como presunto autor de un delito leve de hurto tras llevarse a la carrera tres cuartos de lechazo, valoradas en 120 euros, de un supermercado en el que era conocido por cometer hurtos anteriores. El var",
-      "date": "Sat, 19 Dec 2026 17:54:08 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Cuatro personas heridas en una colisión múltiple entre cinco coches en una gran rotonda de Vigo",
-      "link": "https://www.abc.es/espana/galicia/cuatro-personas-heridas-colision-multiple-cinco-coches-20261219174903-nt.html",
-      "desc": "La plaza de América de Vigo, que contiene una de las rotondas con más tráfico de la ciudad, ha registrado este sábado un accidente múltiple con cinco coches implicados . Como consecuencia, el personal sanitario movilizado ha trasladado al hospital a cuatro per",
-      "date": "Sat, 19 Dec 2026 17:49:03 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Adjudicada por 3,3 millones la rehabilitación de la sala hipóstila diseñada por Rafael Moneo para la estación de Atocha",
-      "link": "https://www.abc.es/espana/madrid/adjudicada-millones-rehabilitacion-sala-hipostila-disenada-rafael-20261219174554-nt.html",
-      "desc": "La cubierta de la sala hipóstila de la estación de Madrid Puerta de Atocha-Almudena Grandes , diseñada por el arquitecto Rafael Moneo y uno de los elementos más emblemáticos de esta infraestructura, está cada vez más cerca de su renovación completa tras la adj",
-      "date": "Sat, 19 Dec 2026 17:45:54 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Interrumpida la alta velocidad entre Madrid y Andalucía por una incidencia en Toledo",
-      "link": "https://www.lavanguardia.com/vida/20261219/11712872/interrumpida-alta-velocidad-madrid-andalucia-incidencia-toledo.html",
-      "desc": "El incidente se debe a&nbsp;problemas en la electrificación provocados por los fuertes vientos que se están viviendo en esta zona",
-      "date": "19 Dec 2026 17:41:40 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "«Autistas fuera»: vuelven a atacar a una familia de Almendralejo y a su hijo de apenas cinco años",
-      "link": "https://www.abc.es/espana/extremadura/autistas-vuelven-atacar-familia-almendralejo-hijo-apenas-20261219174032-nt.html",
-      "desc": "La familia de Almendralejo (Badajoz) que denunció el pasado mes de noviembre las amenazas recibidas por tener un hijo de cinco años dentro del espectro autista ha vuelto a ser víctima de un ataque. Esta vez, los padres han encontrado su vehículo vandalizado co",
-      "date": "Sat, 19 Dec 2026 17:40:33 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Rumanía señala a Rusia por un ataque con drones a tres de sus buques en el mar Negro",
-      "link": "https://www.lavanguardia.com/internacional/20261219/11712865/rumania-senala-rusia-ataque-drones-tres-buques-mar-negro.html",
-      "desc": "El Gobierno rumano anunció haber derribado otro dron que habría violado su espacio aéreo&nbsp;",
-      "date": "19 Dec 2026 17:33:37 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía por una incidencia en la electrificación por el viento",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html",
-      "desc": "Una incidencia en la electrificación provocada por fuertes vientos ha obligado a interrumpir la circulación ferroviaria de trenes de larga y media distancia de alta velocidad que conectan Madrid con Puertollano y Andalucía en ambas vías a la altura de La Sagra",
-      "date": "Sat, 19 Dec 2026 17:10:11 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Real Sociedad B - Córdoba CF  en directo: resumen, goles y minuto a minuto del partido de Segunda División 2026-2027",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/real-sociedad-cordoba-directo-resumen-goles-minuto-20261219165342-dis.html",
-      "desc": "El Córdoba CF despedirá este sábado (18.30 horas) el 2026 con la oportunidad de regresar a los puestos de play off . Tras ver truncada su mejor racha de la temporada frente al Castellón, el conjunto blanquiverde visitará Zubieta con la intención de prolongar s",
-      "date": "Sat, 19 Dec 2026 16:53:42 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La Guardia Civil desmantela una plantación industrial de marihuana en una nave de Rianxo",
-      "link": "https://www.abc.es/espana/galicia/guardia-civil-desmantela-plantacion-industrial-marihuana-nave-20261219165137-nt.html",
-      "desc": "La Guardia Civil ha desmantelado una plantación de marihuana de proporciones industriales en una nave situada en el lugar de Pousada, en el municipio de Rianxo (La Coruña). La actuación se inició tras tener conocimiento de la posible existencia de una plantaci",
-      "date": "Sat, 19 Dec 2026 16:51:38 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "IU afrontará el enésimo un proceso de reformulación tras el descalabro del 29N",
-      "link": "https://www.abc.es/espana/andalucia/iu-afrontara-enesimo-proceso-reformulacion-tras-descalabro-20261219163631-nts.html",
-      "desc": "El coordinador general de Izquierda Unida Andalucía, Toni Valero , ha planteado este sábado 19 la apertura de un proceso de reflexión colectiva para reformular y fortalecer el proyecto político de IU, recuperar su capacidad de influencia social y abordar una «",
-      "date": "Sat, 19 Dec 2026 16:36:31 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Nuevos disturbios perturban la magia navideña en las ciudades francesas",
-      "link": "https://www.lavanguardia.com/internacional/20261219/11712851/incidentes-grandes-ciudades-francesas-pese-masivo-despliegue-judicial.html",
-      "desc": "Los antidisturbios reprimen protestas espontáneas de grupos radicales en París, Marsella, Toulouse, Lyon y Burdeos",
-      "date": "19 Dec 2026 16:21:28 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Alberto Asarta, diputado de Vox, presidirá la Mesa de Edad del Congreso",
-      "link": "https://www.abc.es/espana/alberto-asarta-diputado-vox-presidira-mesa-edad-20261219161532-nt.html",
-      "desc": "La sesión constitutiva del nuevo Congreso surgido de las elecciones generales del pasado 29 de noviembre estará dirigida el próximo miércoles por una Mesa de Edad presidida por el diputado de Vox por Castellón Alberto Asarta , general retirado de 75 años de ed",
-      "date": "Sat, 19 Dec 2026 16:15:33 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La única empresa aspirante a gestionar la Ciudad del Cine de Toledo no acredita inicialmente su solvencia",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/unica-empresa-aspirante-gestionar-ciudad-cine-toledo-20261219154614-nt.html",
-      "desc": "La única empresa que ha concurrido al concurso para gestionar la Ciudad del Cine de Toledo, Brundor, no ha acreditado inicialmente el cumplimiento de los requisitos de capacidad y solvencia económica, financiera y técnica exigidos por la Junta de Castilla-La M",
-      "date": "Sat, 19 Dec 2026 16:01:46 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "De Azorín y Unamuno a Dalí: Madrid declarará la Edad de Plata Bien de Interés Cultural",
-      "link": "https://www.abc.es/espana/madrid/dali-azorin-unamuno-madrid-declarara-edad-plata-20261219153619-nt.html",
-      "desc": "Durante la Edad de Plata, que terminó con el estallido de la Guerra Civil, llegaron a convivir tres generaciones que contribuyeron a la regeneración histórica, intelectual y científica de nuestro país: la del 98, la del 14 y la del 27. Las tertulias de Ramón G",
-      "date": "Sat, 19 Dec 2026 15:42:40 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Juan Carlos I se reúne con León XIV en una audiencia privada en el Vaticano",
-      "link": "https://www.lavanguardia.com/gente/20261219/11712764/juan-carlos-i-reune-leon-xiv-audiencia-privada-vaticano.html",
-      "desc": "La visita del rey emérito a Roma coincide con el debate sobre su posible regreso a España",
-      "date": "19 Dec 2026 14:41:57 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
       "caso": "other"
     }
   ]
