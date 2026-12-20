@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-20T19:44:34Z",
+  "updated": "2026-12-20T23:00:44Z",
   "count": 24,
   "items": [
+    {
+      "title": "El PP califica de “vergonzoso” el indulto al ex fiscal general del Estado Álvaro García Ortiz",
+      "link": "https://www.lavanguardia.com/politica/20261220/11713505/pp-califica-vergonzoso-indulto-ex-fiscal-general-alvaro-garcia-ortiz.html",
+      "desc": "El Ejecutivo en funciones lo aprobará este lunes, después de la reunión del Consejo de Ministros",
+      "date": "20 Dec 2026 23:34:43 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "La última peineta de Sánchez a la Justicia",
+      "link": "https://www.abc.es/espana/agustin-pery-ultima-peineta-sanchez-justicia-20261220231739-nt.html",
+      "desc": "El fiscal fue encontrado culpable, condenado con todas las garantías, y ahí debería quedar la cosa. Pero no. La última peineta al Estado de Derecho, la última meada de oso en el árbol constitucional, tuvo lugar el pasado lunes. El argumento de ese aberrante in",
+      "date": "Sun, 20 Dec 2026 23:17:39 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Un Madrid práctico aprovecha los regalos del Deportivo",
+      "link": "https://www.lavanguardia.com/deportes/20261220/11713501/madrid-practico-aprovecha-regalos-deportivo.html",
+      "desc": "Los blancos se mantienen a ocho puntos del Barcelona tras imponerse en Riazor con un doblete de Mbappé y un gol de Bellingham",
+      "date": "20 Dec 2026 22:52:45 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Vinícius se encara con unos aficionados del Deportivo que le cantaban “suplente, suplente”",
+      "link": "https://www.lavanguardia.com/deportes/20261220/11713499/real-madrid-deportivo-liga-primera-reacciones-declaraciones-mourinho.html",
+      "desc": "El brasileño había salido a calentar a la banda, pero al encararse con el público el delegado Chendo lo llamó a sentarse",
+      "date": "20 Dec 2026 22:46:39 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Belenismo, un patrimonio «muy vivo» que busca el 'apellido' de Patrimonio Mundial",
+      "link": "https://www.abc.es/espana/castilla-leon/belenismo-patrimonio-vivo-busca-apellido-patrimonio-mundial-20261217223158-nt.html",
+      "desc": "«No se trata solo de poner en valor nuestro patrimonio cultural, sino también de reconocer que desde las tradiciones existe todo un toda una herencia que en ocasiones no está debidamente atendida». Es la premisa de la que parte 'Belenismo, patrimonio vivo', un",
+      "date": "Sun, 20 Dec 2026 22:31:58 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Horizonte 2030: la tecnología transforma el ciclo del agua",
+      "link": "https://www.abc.es/espana/castilla-leon/horizonte-2030-tecnologia-transforma-ciclo-agua-20261217223058-nt.html",
+      "desc": "El líquido elemento, tal y como reza la expresión, es clave y fundamental para el ciclo vital de los seres humanos, pero también para aspectos como la economía, el desarrollo de los municipios o el cuidado del entorno natural. Castilla y León, con una extensió",
+      "date": "Sun, 20 Dec 2026 22:30:58 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El Consejo de Ministros indultará este lunes al ex fiscal general del Estado",
+      "link": "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html",
+      "desc": "El Gobierno debe alegar razones de justicia, equidad y utilidad pública para aprobar la medida de gracia",
+      "date": "20 Dec 2026 22:30:22 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Sánchez indultará a García Ortiz en el Consejo de Ministros de este lunes",
+      "link": "https://www.abc.es/espana/sanchez-indultara-garcia-ortiz-ultimo-consejo-ministros-20261221222702-nt.html",
+      "desc": "La situación de interinidad del Gobierno tras las elecciones del 29N no ha sido un impedimento para que Pedro Sánchez salde su deuda política con el ex fiscal general del Estado Álvaro García Ortiz. Un último servicio. Tal y como se preveía y como han confirma",
+      "date": "Sun, 20 Dec 2026 22:27:23 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Una patrulla de la Guardia Urbana abre fuego contra un coche que trató de embestirlos",
+      "link": "https://www.lavanguardia.com/sucesos/20261220/11713493/patrulla-guardia-urbana-abre-fuego-coche-trato-embestirlos.html",
+      "desc": "",
+      "date": "20 Dec 2026 22:12:29 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Alberto Hernández Garrobo será el candidato del PSOE a la Alcaldía de Villarrubia de Santiago",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/alberto-hernandez-garrobo-candidato-psoe-alcaldia-villarrubia-20261220205050-nt.html",
+      "desc": "Alberto Hernández Garrobo será el candidato del PSOE a la Alcaldía de la localidad toledana de Villarrubia de Santiago en las elecciones municipales de mayo de 2027. Así lo ha anunciado la actual regidora, Concepción Monzón de Gracia, durante la cena de Navida",
+      "date": "Sun, 20 Dec 2026 20:50:50 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Muere un montañero de 27 años en la sierra de Guadarrama al caer varios metros por el viento",
+      "link": "https://www.abc.es/espana/madrid/muere-montanero-anos-pedriza-caer-varios-metros-20261220204134-nt.html",
+      "desc": "Un montañero de 27 años ha muerto este domingo en la zona de El Yelmo, en La Pedriza ( Comunidad de Madrid ), tras caer varios metros empujado por el fuerte viento. Los servicios de emergencias que se han desplazado al lugar no han podido hacer nada por reanim",
+      "date": "Sun, 20 Dec 2026 20:41:35 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Un montañero de 27 años fallece en la sierra madrileña al despeñarse por el fuerte viento",
+      "link": "https://www.lavanguardia.com/local/madrid/20261220/11713472/montanero-27-anos-fallece-sierra-madrilena-despenarse-fuerte-viento.html",
+      "desc": "El joven se precipitó durante una travesía por La Pedriza",
+      "date": "20 Dec 2026 20:11:37 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
     {
       "title": "Así acaba el Córdoba CF el 2026 en la clasificación de Segunda División: la permanencia encarrilada y la llama del play off sigue viva",
       "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/acaba-cordoba-2026-clasificacion-segunda-division-permanencia-20261220200947-nts.html",
@@ -120,126 +240,6 @@
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Hizbulah exhibe su músculo con una manifestación masiva en Beirut",
-      "link": "https://www.lavanguardia.com/internacional/20261220/11713418/hizbulah-exhibe-musculo-manifestacion-masiva-beirut.html",
-      "desc": "La milicia chií intensifica el pulso con el Gobierno libanés tras semanas de protestas callejeras",
-      "date": "20 Dec 2026 18:30:05 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "El PP se reafirma en su desconfianza con Sánchez: «El 99% de la documentación que nos han dado está en Internet»",
-      "link": "https://www.abc.es/espana/pp-reafirma-desconfianza-sanchez-documentacion-dado-internet-20261220182408-nt.html",
-      "desc": "Los contactos entre el Gobierno en funciones, PP y Vox sobre el traspaso de poderes han terminado convirtiéndose en una sucesión de reproches mutuos . Si el viernes pasado el Ejecutivo presumió de haber enviado «2.200 folios» a los partidos que aspiran a gober",
-      "date": "Sun, 20 Dec 2026 18:24:09 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Gobierno niega falta de transparencia tras las críticas de PP y Vox",
-      "link": "https://www.lavanguardia.com/politica/20261220/11713420/pp-vox-denuncian-falta-transparencia-gobierno-98-9-paginas-entregado-esta-internet.html",
-      "desc": "Los populares sospechan que Sánchez oculta un posible indulto al exfiscal general del Estado",
-      "date": "20 Dec 2026 18:18:11 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Carnero destaca el Belén de Feliciano Trebolle como «una de las grandes referencias navideñas de Valladolid»",
-      "link": "https://www.abc.es/espana/castilla-leon/carnero-destaca-belen-feliciano-trebolle-grandes-referencias-20261220181052-nt.html",
-      "desc": "El alcalde de Valladolid, Jesús Julio Carnero, ha dedicado una parte destacada de su pregón de Navidad, pronunciado este domingo en la iglesia de San Lorenzo, al Belén de la familia Trebolle-Liz, con un reconocimiento expreso a Feliciano Trebolle y a su famili",
-      "date": "Sun, 20 Dec 2026 18:10:52 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El PSOE subraya el alcance social de los presupuestos de Castilla-La Mancha de 2027",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/psoe-page-subraya-alcance-social-presupuestos-regionales-20261220180351-nt.html",
-      "desc": "El PSOE de Castilla-La Mancha ha subrayado este domingo el alcance social de los presupuestos regionales para 2027, aprobados el pasado miércoles por las Cortes regionales, con los que pretende consolidar los servicios públicos, especialmente en el mundo rural",
-      "date": "Sun, 20 Dec 2026 18:03:52 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Gobierno andaluz apura el plazo para sumar propuestas de la oposición al Presupuesto",
-      "link": "https://www.abc.es/espana/andalucia/gobierno-andaluz-apura-plazo-sumar-propuestas-oposicion-20261220175438-nts.html",
-      "desc": "Hasta el último minuto, «hay partido». Esta semana se debate en el pleno del Parlamento andaluz la Ley de Presupuestos 2027 , con la aprobación definitiva el próximo martes 22 de diciembre para que puedan entrar en vigor el 1 de enero. El Gobierno ha fijado es",
-      "date": "Sun, 20 Dec 2026 17:54:38 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Localizado el cadáver de una mujer en el cauce del río Bernesga en León",
-      "link": "https://www.abc.es/espana/castilla-leon/localizado-cadaver-mujer-cauce-rio-bernesga-leon-20261220175345-nt.html",
-      "desc": "El cadáver de una mujer apareció esta mañana en el río Bernesga de León, en la zona situada en el paseo de Papalaguinda frente al Parque de Bomberos de la ciudad, según confirma el Servicio de Emergencias 1-1-2 de Castilla y León y la Subdelegación del Gobiern",
-      "date": "Sun, 20 Dec 2026 17:53:45 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El historiador Luis Antequera «desmonta la leyenda negra» sobre el papel de España en América",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/historiador-luis-antequera-desmonta-leyenda-negra-sobre-20261220175205-nt.html",
-      "desc": "Con el Lema 'Desmontando la leyenda negra', Luis Antequera Becerra, refutado escritor y divulgador histórico, cristológico e hispanista y español ha repasado durante la Primera Jornada de La Hispanidad en Oropesa del Mar (Castellón), la «primera guerra propaga",
-      "date": "Sun, 20 Dec 2026 17:52:05 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Cuatro heridos, dos de ellos graves, al empotrarse un coche contra una autoescuela en Gerona",
-      "link": "https://www.abc.es/espana/cataluna/cuatro-heridos-dos-graves-empotrarse-coche-autoescuela-20261220174212-nt.html",
-      "desc": "Cuatro personas han resultado heridas, dos de ellas de gravedad, este domingo al chocar un coche contra el local de una autoescuela situada en la calle Emili Grahit, en el centro de Gerona . El impacto del vehículo contra el establecimiento ha destrozado los c",
-      "date": "Sun, 20 Dec 2026 17:42:13 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Villaluenga de la Sagra, Cobeja y Yuncler unen sus voces contra la planta de biogás",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/villaluenga-sagra-cobeja-yuncler-unen-voces-planta-20261220173529-nt.html",
-      "desc": "Vecinos de Villaluenga de la Sagra, Cobeja y Yuncler han unido sus voces para expresar su rechazo a la planta de biogás proyectada en el primero de estos municipios toledanos. La manifestación, convocada en Villaluenga por la Asociación de Vecinos 'La Sagra Vi",
-      "date": "Sun, 20 Dec 2026 17:35:29 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Un muerto y un desaparecido tras volcar una planeadora que huía de la Guardia Civil en Lugo",
-      "link": "https://www.lavanguardia.com/sucesos/20261220/11713385/muerto-desaparecido-volcar-planeadora-huia-guardia-civil-lugo.html",
-      "desc": "En el momento del siniestro, estaba vigente una alerta de nivel rojo, el máximo existente, en todo el litoral de la provincia de Lugo por temporal costero",
-      "date": "20 Dec 2026 15:43:33 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "De Bardem a Tosar, de Querejeta a Sorogoyen: la Cultura, en alerta por la llegada de la ultraderecha",
-      "link": "https://www.lavanguardia.com/gente/20261220/11713379/bardem-tosar-querejeta-sorogoyen-mundo-cultura-alerta-llegada-ultraderecha.html",
-      "desc": "Cancelaciones de teatro, retirada de libros y censura previa: los hechos ocurridos en varias CC. AA. provocan inquietud en la industria de las artes escénicas",
-      "date": "20 Dec 2026 14:45:42 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
       "caso": "other"
     }
   ]
