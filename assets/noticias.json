@@ -1,7 +1,167 @@
 {
-  "updated": "2026-12-21T20:43:06Z",
+  "updated": "2026-12-22T02:58:35Z",
   "count": 24,
   "items": [
+    {
+      "title": "Una mayoría para poner fin al 'congelador de Armengol'",
+      "link": "https://www.abc.es/espana/mayoria-poner-fin-congelador-armengol-20261222012724-nt.html",
+      "desc": "El acuerdo entre PP y Vox para que los populares presidan Congreso y Senado se vislumbró este lunes en Génova como la primera fumata blanca de la legislatura. No es la más importante, aún queda camino por recorrer hasta la investidura de Alberto Núñez Feijóo c",
+      "date": "Tue, 22 Dec 2026 01:27:24 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La elección de las Mesas de Congreso y Senado: 16 cargos y 2,3 millones de euros en juego",
+      "link": "https://www.abc.es/espana/eleccion-mesas-congreso-senado-acuerdos-cargos-aire-20261222012714-nt.html",
+      "desc": "Como una suerte de estreno de curso académico, la nueva legislatura arranca en las Cortes con la sesión constitutiva de este miércoles, 23 de diciembre. Más allá de la vuelta a la rutina, del reencuentro entre caras conocidas y los nervios de quienes estrenan ",
+      "date": "Tue, 22 Dec 2026 01:27:14 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Vox gana fuerza para negociar ministerios tras hacerse el PP con las presidencias de las Cortes",
+      "link": "https://www.abc.es/espana/vox-gana-fuerza-negociar-ministerios-tras-hacerse-20261222012638-nt.html",
+      "desc": "PP y Vox se han esforzado en dejar claro que las negociaciones para las Cortes Generales y para el futuro programa de Gobierno, también la composición del mismo, transitan por carriles paralelos. Pero dirigentes de ambos partidos reconocen que «todo se está ha",
+      "date": "Tue, 22 Dec 2026 01:26:38 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El Supremo avisa de que el indulto a García Ortiz abre la puerta a perdonar también la 'Kitchen' o a Ábalos",
+      "link": "https://www.abc.es/espana/supremo-avisa-indulto-garcia-ortiz-abre-puerta-20261222012445-nt.html",
+      "desc": "Aunque esperada, la decisión del Gobierno en funciones de indultar a su exfiscal general del Estado Álvaro García Ortiz ha causado un enorme malestar en el Alto Tribunal, cuya Sala Segunda juzgó, condenó y se opuso a la concesión de esta medida de gracia preci",
+      "date": "Tue, 22 Dec 2026 01:24:45 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Moncloa reivindica el indulto y cumple con 'su' fiscal general: «No nos hemos escondido»",
+      "link": "https://www.abc.es/espana/moncloa-defiende-indulto-cumple-fiscal-general-escondido-20261222012437-nt.html",
+      "desc": "El Gobierno culmina una legislatura marcada por los choques entre poderes del Estado con un nuevo desafío al Tribunal Supremo. Si el último mandato de Pedro Sánchez arrancaba con el enfrentamiento por la ley de amnistía, terminará con el indulto al ex fiscal g",
+      "date": "Tue, 22 Dec 2026 01:24:37 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El mes que sobra",
+      "link": "https://www.abc.es/espana/eugenio-ribon-seisdedos-mes-sobra-20261222012426-nt.html",
+      "desc": "En 1797, en su 'Metafísica de las costumbres', Kant despachó el derecho de gracia en un solo párrafo, tan breve como severo. Lo llamó el más resbaladizo de los derechos del soberano: le sirve para exhibir el brillo de su majestad y, al hacerlo, para cometer un",
+      "date": "Tue, 22 Dec 2026 01:24:26 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El hijo de José Bono promueve su hípica bajo el sello de la Guardia Real de Marruecos",
+      "link": "https://www.abc.es/espana/hijo-jose-bono-mueve-hipica-marruecos-bajo-20261222012017-nt.html",
+      "desc": "El hijo del exministro José Bono, José Bono Rodríguez, ha mantenido una presencia continuada en el Morocco Royal Tour, el principal circuito internacional de salto de obstáculos de Marruecos, con inscripciones, montas y caballos de su propiedad —además de soci",
+      "date": "Tue, 22 Dec 2026 01:20:17 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Bicimad crece en Pozuelo: tres nuevas estaciones para conectar zonas residenciales, comerciales y empresariales",
+      "link": "https://www.abc.es/espana/madrid/pozuelo-estrena-tres-nuevas-estaciones-bicimad-20261222010836-nt.html",
+      "desc": "Bicimad sigue creciendo en Pozuelo. La Empresa Municipal de Transportes (EMT Madrid) pone en funcionamiento este martes tres nuevas estaciones en el municipio vecino, que desde el pasado mes de julio forma parte de esta red. Esta localidad cuenta ahora con 33 ",
+      "date": "Tue, 22 Dec 2026 01:08:36 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El Hospital Niño Jesús evita 30.000 noches de ingreso con la atención en domicilio",
+      "link": "https://www.abc.es/espana/madrid/hospital-nino-jesus-evito-30000-noches-ingreso-20261222010825-nt.html",
+      "desc": "El Hospital Infantil Niño Jesús cuenta con 20 años de experiencia en trasladar el hospital al domicilio de los pacientes. Un proceso que comenzó con la unidad de paliativos pediátricos , al que se le han sumado tres unidades asistenciales diferenciadas más. Gr",
+      "date": "Tue, 22 Dec 2026 01:08:25 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La polarización que viene",
+      "link": "https://www.lavanguardia.com/opinion/20261222/11714356/polarizacion-viene.html",
+      "desc": "El indulto es un mensaje claro de Sánchez a todos los que le amenazan con la cárcel",
+      "date": "22 Dec 2026 00:05:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Page desvela en 'El Hormiguero' su pasión por los cruceros: «Es pisar el barco y empezar a dormir bien»",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/page-desvela-hormiguero-pasion-cruceros-pisar-barco-20261221232905-nt.html",
+      "desc": "Emiliano García-Page ha vuelto este lunes a 'El Hormiguero' y lo ha hecho con una caja de mazapanes de Santo Tomé bajo el brazo , en vaqueros, sin corbata y con una chaqueta de ante azul marino. El presidente de Castilla-La Mancha ha acudido por tercera vez al",
+      "date": "Mon, 21 Dec 2026 23:29:06 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Page ironiza sobre Bono y quienes llegan a Madrid: «Empieza la gente a levitar»",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/page-ironiza-sobre-bono-llegan-madrid-empieza-20261221231755-nt.html",
+      "desc": "El presidente de Castilla-La Mancha, Emiliano García-Page , ha reconocido el distanciamiento político que mantiene con José Bono desde su incorporación a la política nacional y ha mostrado su sorpresa por las informaciones que afectan al expresidente del Gobie",
+      "date": "Mon, 21 Dec 2026 23:17:55 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Page rechaza el indulto a García Ortiz y reclama acotar por ley la amnistía",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/page-rechaza-indulto-garcia-ortiz-reclama-acotar-20261221230204-nt.html",
+      "desc": "El presidente de Castilla-La Mancha, Emiliano García-Page, ha expresado este lunes su rechazo al indulto a Álvaro García Ortiz y ha defendido la necesidad de actualizar la legislación para evitar que esta medida de gracia pueda utilizarse con fines políticos. ",
+      "date": "Mon, 21 Dec 2026 23:02:04 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El PSOE cederá un puesto en la Mesa del Congreso a ERC y otro al Frente Amplio en el Senado",
+      "link": "https://www.lavanguardia.com/politica/20261221/11714357/psoe-cedera-puesto-mesa-congreso-erc-frente-amplio-senado.html",
+      "desc": "Los socialistas confirman un pacto para  “garantizar unas mesas plurales” en ambas Cámaras",
+      "date": "21 Dec 2026 22:07:11 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Buscan a un adolescente de 15 años por la muerte a puñaladas de un joven en Valencia",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/buscan-adolescente-anos-muerte-punaladas-joven-valencia-20261221215042-nt.html",
+      "desc": "La Guardia Civil busca a un adolescente de 15 años de edad como presunto autor del apuñalamiento por el que falleció un joven en la madrugada del pasado viernes al sábado en una reyerta en Bolbaite (Valencia), según han confirmado fuentes de la investigación. ",
+      "date": "Mon, 21 Dec 2026 21:50:43 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El agresor de Carlos Mazón se entrega en una comisaría de Alicante",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/agresor-carlos-mazon-entrega-comisaria-alicante-20261221213721-nt.html",
+      "desc": "El joven, de 22 años, que ha agredido este lunes al expresidente de la Generalitat y diputado del PP en las Cortes Valencianas, Carlos Mazón , se ha entregado en una comisaría de Alicante. Este individuo atacó al dirigente popular en plena calle después de ace",
+      "date": "Mon, 21 Dec 2026 21:37:37 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
     {
       "title": "Detenida una mujer en Vélez-Málaga por atropellar y matar a su novio",
       "link": "https://www.abc.es/espana/andalucia/malaga/detenida-mujer-velezmalaga-atropellar-matar-novio-20261221210547-nts.html",
@@ -30,6 +190,16 @@
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Junts pide la paralización de las obras del tranvía tras la denuncia del PP",
+      "link": "https://www.lavanguardia.com/local/barcelona/20261221/11714348/junts-paralizacion-obras-tranvia-denuncia-pp.html",
+      "desc": "El gobierno municipal defiende la legalidad del proyecto de unión por la Diagonal",
+      "date": "21 Dec 2026 20:49:37 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
       "caso": "other"
     },
     {
@@ -70,176 +240,6 @@
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Heridos dos menores tras la explosión de una olla exprés en una vivienda en Cuenca",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/heridos-dos-menores-tras-explosion-olla-expres-20261221202754-nt.html",
-      "desc": "Dos menores de edad han resultado heridos este lunes tras la explosión de una olla exprés en una vivienda en Cuenca capital , según han confirmado a Europa Press fuentes del Servicio de Emergencias 112 de Castilla-La Mancha. El aviso ha sido recibido a las 19:",
-      "date": "Mon, 21 Dec 2026 20:27:55 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "De la Rosa se estrena en la novela histórica con intrigas, traiciones y envidias en la corte de Alfonso X",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/rosa-estrena-novela-historica-intrigas-traiciones-envidias-20261221201739-nt.html",
-      "desc": "Intrigas, traiciones y envidias en la corte toledana del rey Alfonso X son el eje de la historia que Eduardo de la Rosa ha tejido en la que es su primera novela histórica. El autor toledano ha presentado este lunes su libro 'El traductor del rey. Entre cordero",
-      "date": "Mon, 21 Dec 2026 20:17:39 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Otro instituto gallego usa sus redes sociales para enaltecer el independentismo, de la mano de sus profesores",
-      "link": "https://www.abc.es/espana/galicia/instituto-gallego-usa-redes-sociales-enaltecer-independentismo-20261221201353-nt.html",
-      "desc": "La apertura de diligencias previas por parte de Inspección Educativa para recabar información sobre la exhibición de una bandera estreleira en el IES Antón Fraguas de Santiago derivó este lunes en una nueva publicación en redes por parte de otro centro público",
-      "date": "Mon, 21 Dec 2026 20:13:53 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El PSOE posterga el debate sobre el liderazgo del partido hasta después de la investidura de Feijóo",
-      "link": "https://www.abc.es/espana/psoe-continuidad-portavoces-parlamentarios-encalla-fecha-congreso-20261221200724-nt.html",
-      "desc": "El PSOE sigue avanzando en la definición de su proyecto de oposición al futuro gobierno de PP y Vox. Francina Armengol trata de hacer esta empresa compatible con la consolidación de un clima de paz interna que pueda sostenerse hasta la elección de un nuevo lid",
-      "date": "Mon, 21 Dec 2026 20:07:24 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Otros 17 productos de pimienta retirados del mercado por contener semillas tóxicas",
-      "link": "https://www.lavanguardia.com/vida/20261221/11714316/otros-17-productos-pimienta-retirados-mercado-contener-semillas-toxicas.html",
-      "desc": "Se han distribuido por todo el territorio y corresponden a marcas muy conocidas del mercado&nbsp;",
-      "date": "21 Dec 2026 19:59:48 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Asaja Nacional reclama al futuro Gobierno una postura firme contra el nuevo modelo de la PAC",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/asaja-nacional-reclama-futuro-gobierno-postura-firme-20261221195847-nts.html",
-      "desc": "Abierto el debate sobre el pretendido nuevo planteamiento de la Política Agraria Común (PAC) de la Unión Europea, el Salón Liceo del Real Círculo de la Amistad acogió este viernes un encuentro respecto del asunto. Bajo la organización de Asociación Agraria-Jóv",
-      "date": "Mon, 21 Dec 2026 19:58:48 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Tres años de una mañana de frío y dolor: el caso Cerro Muriano afronta un juicio histórico",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/tres-anos-manana-frio-dolor-cerro-muriano-20261221195843-nts.html",
-      "desc": "Un 21 de diciembre es un día frío en Córdoba. Lo ha sido el del año 2026 y lo fue también en 2023 y todavía más en Cerro Muriano . Cuando apenas había amanecido el día la desaparición de dos soldados que cruzaban en unas maniobras el lago artificial de la base",
-      "date": "Mon, 21 Dec 2026 19:58:43 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Córdoba CF se interesa por Diego Sánchez para reforzar el lateral izquierdo",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-interesa-diego-sanchez-reforzar-lateral-izquierdo-20261221195703-nts.html",
-      "desc": "El Córdoba CF comienza a poner nombres propios a su principal objetivo de cara al próximo mercado invernal. Las dificultades que está encontrando la dirección deportiva para incorporar a un lateral izquierdo que compita con Dani Tasende han llevado a la entida",
-      "date": "Mon, 21 Dec 2026 19:57:04 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Muere la mecenas y empresaria Isabel Suqué, presidenta del Festival de Peralada",
-      "link": "https://www.lavanguardia.com/cultura/20261221/11714306/muere-mecenas-empresaria-isabel-suque-presidenta-festival-peralada.html",
-      "desc": "La heredera del proyecto artístico de su madre, Carmen Mateu, tenía 68 años",
-      "date": "21 Dec 2026 19:48:41 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Herido un trabajador de 27 años tras caer de una altura de dos plantas en La Villa de Don Fadrique",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/herido-trabajador-anos-tras-caer-altura-dos-20261221194706-nt.html",
-      "desc": "Un trabajador de 27 años ha resultado herido tras caer de una altura de dos plantas en una casa en la localidad toledana de La Villa de Don Fadrique, según han confirmado a Europa Press fuentes Servicio de Emergencias del 112 de Castilla-La Mancha. El aviso se",
-      "date": "Mon, 21 Dec 2026 19:47:06 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Vibra Mahou Day en Valencia: horarios de los conciertos del 26 de diciembre",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/vibra-mahou-day-valencia-horarios-conciertos-diciembre-20261221193738-nt.html",
-      "desc": "La primera edición de Vibra Mahou Day llega a Valencia este sábado 26 de diciembre con las entradas agotadas. Los directos de Mujeres, La Paloma y Mala Gestión, junto a las sesiones de Mario Oldies, Fat Gordon e INNMIR, despedirán la programación anual de 'Els",
-      "date": "Mon, 21 Dec 2026 19:37:39 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La Junta asegura la celebración del Gran Premio de Jerez los próximo cinco años",
-      "link": "https://www.abc.es/espana/andalucia/cadiz/junta-asegura-celebracion-gran-premio-jerez-proximo-20261221192330-nts.html",
-      "desc": "La Consejería de Deporte aportará 4,5 millones de euros para financiar las inversiones exigidas por la Federación Internacional de Motociclismo (FIM) y MotoGP Group para la homologación de la pista y demás instalaciones, para la celebración del Gran Premio de ",
-      "date": "Mon, 21 Dec 2026 19:23:30 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El PP exige a Page que hable sobre Bono tras conocerse el papel de su familia en el desarrollo urbanístico de Valdeluz",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/pp-exige-page-hable-sobre-bono-tras-20261221192000-nt.html",
-      "desc": "La vicesecretaria de Igualdad y Mujer del Partido Popular de Castilla-La Mancha, María Patricio, ha exigido este lunes a Emiliano García-Page que dé explicaciones sobre los negocios de José Bono y de su entorno en la región , después de que este diario haya pu",
-      "date": "Mon, 21 Dec 2026 19:20:00 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La Guardia Civil ve «determinante» el papel de los altos cargos del PSOE de Aragón para el despegue de Forestalia",
-      "link": "https://www.abc.es/espana/guardia-civil-determinante-papel-altos-cargos-psoe-20261221191853-nt.html",
-      "desc": "La Unidad Central Operativa de Medio Ambiente (UCOMA) de la Guardia Civil sostiene que el avance de los proyectos renovables de Forestalia en Aragón descansó, entre otros resortes, en la actuación de dos exdirectores generales de los ejecutivos autonómicos pre",
-      "date": "Mon, 21 Dec 2026 19:18:54 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "gen"
-    },
-    {
-      "title": "El Gobierno indulta al exalcalde pedáneo de Bembrive (Vigo), inhabilitado por prevaricación administrativa",
-      "link": "https://www.abc.es/espana/galicia/gobierno-indulta-exalcalde-pedaneo-bembrive-vigo-inhabilitado-20261221185446-nt.html",
-      "desc": "El Gobierno en funciones ha concedido el indulto parcial al ex alcalde pedáneo de Bembrive (Vigo), el socialista Marcos Castro González , condenado en 2022 a doce años de inhabilitación para empleo o cargo público por la Audiencia de Pontevedra en el 'caso de ",
-      "date": "Mon, 21 Dec 2026 18:54:46 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Premian el proyecto de Global Omnium que mide la absorción de CO2 de la huerta valenciana",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/premian-proyecto-global-omnium-mide-absorcion-co2-20261221180842-nt.html",
-      "desc": "Global Omnium ha sido distinguida con el Reconocimiento MICE Comunitat Valenciana 2026 en la categoría de Legado por HortiGO, una iniciativa de GO2 by Global Omnium que mide la capacidad de absorción de CO2 y la huella hídrica de la huerta valenciana y conecta",
-      "date": "Mon, 21 Dec 2026 18:51:19 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Gobierno da por superada la crisis de Ceuta tras el retorno de 20.000 migrantes a Marruecos",
-      "link": "https://www.lavanguardia.com/politica/20261221/11714270/gobierno-da-superada-crisis-ceuta-retorno-20-000-migrantes-marruecos.html",
-      "desc": "El Ejecutivo, que asegura que las fronteras terrestres y marítimas “están bajo control”, no prorrogará el mando único cuando quedan unos 4.000 menores no acompañados tutelados por la ciudad autónoma",
-      "date": "21 Dec 2026 18:34:20 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
       "caso": "other"
     }
   ]
