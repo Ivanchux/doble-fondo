@@ -1,7 +1,147 @@
 {
-  "updated": "2026-12-22T18:39:39Z",
+  "updated": "2026-12-23T00:06:52Z",
   "count": 24,
   "items": [
+    {
+      "title": "Abascal confirma a Feijóo",
+      "link": "https://www.lavanguardia.com/opinion/20261222/11715303/abascal-confirma-feijoo.html",
+      "desc": "Más allá de los nombres y cargos... qué proyecto de país van a defender el PP y Vox",
+      "date": "22 Dec 2026 23:35:54 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Rescatadas 18 personas de un tren tras chocar con un árbol en Gerona",
+      "link": "https://www.abc.es/espana/cataluna/rescatadas-personas-tren-tras-chocar-arbol-gerona-20261222225308-nt.html",
+      "desc": "Los Bomberos de la Generalitat han rescatado a 18 personas de un tren de la línea 3 de Rodalies este martes por la noche después de que chocara con un árbol en Ribes de Freser ( Gerona ). El tren ha chocado con la catenaria en torno a las 20.30 horas , y los b",
+      "date": "Tue, 22 Dec 2026 22:53:08 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La Bonoloto sonríe a La Carlota con un premio de más de 77.000 euros",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/bonoloto-sonrie-carlota-premio-77000-euros-20261222222122-nts.html",
+      "desc": "El Gordo de Navidad ha dejado pocas alegrías en Córdoba este martes, pero al final del día sí hay un premio, y no es de la Lotería Naciona l, sino de la Bonoloto. El sorteo ha dejado un segundo premio, con algo más de 77.300 euros, que ya superan lo asignado p",
+      "date": "Tue, 22 Dec 2026 22:21:23 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Cacín, el epicentro del terremoto de Granada, sufre una decena de réplicas",
+      "link": "https://www.abc.es/espana/andalucia/granada/cacin-epicentro-terremoto-granada-sufre-decena-replicas-20261222211109-nts.html",
+      "desc": "La provincia de Granada vive con preocupación tras el terremoto de magnitud 4,8 producido a las 17,32 horas de este martes 22 de diciembre. A pesar de que se ha sentido en la mayor parte de la provincia, así como en las aledañas, hay un pueblo donde se han pro",
+      "date": "Tue, 22 Dec 2026 21:11:10 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Aranda del Duero reparte 802 millones del Gordo de Navidad",
+      "link": "https://www.lavanguardia.com/local/castilla-leon/20261222/11715254/aranda-duero-reparte-802-millones-gordo-navidad.html",
+      "desc": "El segundo premio, muy repartido, deja 15 millones  en Catalunya",
+      "date": "22 Dec 2026 20:48:06 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "La fortuna abraza con casi mil millones a Castilla y León en el sorteo de Navidad",
+      "link": "https://www.abc.es/espana/castilla-leon/fortuna-abraza-mil-millones-castilla-leon-sorteo-20261222204652-nt.html",
+      "desc": "Pocas veces el Sorteo Extraordinario de la Lotería de Navidad sonreía a Castilla y León como lo ha hecho este año. El Gordo, casi íntegro, iba a parar a la localidad burgalesa de Aranda de Duero, mientras que un tercer premio se vendía en el municipio zamorano",
+      "date": "Tue, 22 Dec 2026 20:46:52 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El Servicio Catalán de Salud investiga la extirpación de pechos, ovarios y trompas a una mujer de Reus",
+      "link": "https://www.abc.es/espana/cataluna/servicion-catalan-salud-investiga-extirpacion-pechos-ovarios-20261222204505-nt.html",
+      "desc": "El Servicio Catalán de la Salud (CatSalut) ha abierto un expediente por el caso de una mujer de Reus que perdió pechos, ovarios y trompas tras un falso positivo en un test genético de cáncer en 2020. El Hospital Sant Joan de Reus, en respuesta a la reclamación",
+      "date": "Tue, 22 Dec 2026 20:46:04 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Gabriele D'Annunzio. Un poeta inventó el fascismo",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/gabriele-dannunzio-poeta-invento-fascismo-20261222204553-nt.html",
+      "desc": "Un poeta inventó el fascismo y un periodista le puso nombre. Se trata de Gabriele D'Annunzio (1863-1938), un poeta ultranacionalista que, tras resultar perjudicada Italia en el reparto de la Primera Guerra Mundial, decidió invadir por su cuenta en 1919 la ciud",
+      "date": "Tue, 22 Dec 2026 20:45:53 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Un terremoto con epicentro en la provincia de Granada se deja sentir en varios puntos de Córdoba",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/terremoto-epicentro-provincia-granada-deja-sentir-varios-20261222201306-nts.html",
+      "desc": "Un terremoto de magnitud 4,7 se ha registrado en la tarde de este martes, 22 de diciembre, con epicentro en la localidad granadina de Cacín y también se ha notado en Córdoba. El seísmo se ha dejado sentir en un total de 244 localidades y núcleos de población d",
+      "date": "Tue, 22 Dec 2026 20:13:07 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El valor de mercado del Córdoba CF se dispara hasta los 19 millones de euros: Percan y Diego Bri lideran la revalorización",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/valor-mercado-cordoba-dispara-millones-euros-percan-20261222195450-nts.html",
+      "desc": "El buen hacer del Córdoba CF durante la temporada también tiene su reflejo en el mercado. Después de despedir el 2026 con 30 puntos en su casillero y como el máximo goleador de Segunda División, el conjunto blanquiverde ha visto cómo buena parte de los protago",
+      "date": "Tue, 22 Dec 2026 19:54:51 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Juan Ortega, Pablo Aguado y el novillero cordobés Manuel Quintana torearán el Sábado de Pasión en Pozoblanco",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/juan-ortega-pablo-aguado-novillero-cordobes-manuel-20261222195404-nts.html",
+      "desc": "El Ayuntamiento de Pozoblanco y la empresa cordobesa Caído y Soledad S.L. han presentado este martes martes el cartel de la tradicional corrida del Sábado de Pasión que se celebrará el próximo sábado 20 de marzo, víspera del Domingo de Ramos, en el coso de Los",
+      "date": "Tue, 22 Dec 2026 19:54:05 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La Junta reactiva la fase de preemergencia ante el nuevo terremoto de Granada",
+      "link": "https://www.abc.es/espana/andalucia/granada/junta-reactiva-fase-preemergencia-ante-nuevo-terremoto-20261222195041-nts.html",
+      "desc": "El Gobierno andaluz ha activado la fase de preemergencia, situación operativa 0, del Plan de Emergencia ante el riesgo sísmico, tras detectarse este martes, 22 de diciembre, un terremoto de magnitud 4,7 en la provincia de Granada, con epicentro que en principi",
+      "date": "Tue, 22 Dec 2026 19:50:42 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Armengol inyecta ánimo al PSOE para la travesía del desierto: “Ante la adversidad, tendremos más garra”",
+      "link": "https://www.lavanguardia.com/politica/20261222/11715231/armengol-inyecta-animo-psoe-travesia-desierto-adversidad-tendremos-mas-garra.html",
+      "desc": "La hasta ahora presidenta del Congreso critica que su sucesora, Cayetana Álvarez de Toledo, representa al sector “más radical” del PP: “Vox se sentirá muy bien representado”",
+      "date": "22 Dec 2026 19:38:31 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Herido un trabajador del Ayuntamiento de Valdepeñas tras cortarse con una radial en una pierna",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/herido-trabajador-ayuntamiento-valdepenas-tras-cortarse-radial-20261222193808-nt.html",
+      "desc": "Un empleado del Ayuntamiento de Valdepeñas de 38 años ha resultado este martes herido tras cortarse con una radial en una pierna mientras realizaba trabajos en la vía pública . El Servicio de Atención y Coordinación de Urgencias y Emergencias 112 de Castilla-L",
+      "date": "Tue, 22 Dec 2026 19:38:08 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
     {
       "title": "Ingresa en prisión el detenido por la agresión mortal del 5 de diciembre en Salamanca",
       "link": "https://www.abc.es/espana/castilla-leon/ingresa-prision-detenido-agresion-mortal-diciembre-salamanca-20261222192637-nt.html",
@@ -53,9 +193,9 @@
       "caso": "other"
     },
     {
-      "title": "El volcado del WhatsApp de Samper revela una fluida relación con la DGA: «No hubiera sido posible sin ti»",
+      "title": "La Guardia Civil revela mensajes del dueño de Forestalia con el actual director del Inaga: «Contigo al fin del mundo»",
       "link": "https://www.abc.es/espana/aragon/volcado-whatsapp-samper-revela-fluida-relacion-dga-20261222190807-nt.html",
-      "desc": "Según se desprende del último atestado levantado por agentes de la Ucoma (la unidad de investigación medioambiental de la Guardia Civil), al que ha tenido acceso este periódico, en el volcado forense de los mensajes del WhatsApp atribuido a Fernando Samper Riv",
+      "desc": "Según se desprende del último informe elaborado por agentes de la Ucoma (la unidad de investigación medioambiental de la Guardia Civil) sobre la trama de las renovables en Aragón, al que ha tenido acceso ABC, en el volcado forense de los mensajes del WhatsApp ",
       "date": "Tue, 22 Dec 2026 19:08:08 +0100",
       "source": "ABC",
       "color": "#c0392b",
@@ -93,150 +233,10 @@
       "caso": "other"
     },
     {
-      "title": "Juan Casado, 37 años: «Viví en Alemania, Japón y Finlandia, pero volví para cuidar olivos en un pueblo de Córdoba»",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/juan-casado-anos-vivi-alemania-japon-finlandia-20261222183522-nts.html",
-      "desc": "En plena campiña cordobesa, dentro de la comarca del Alto Guadalquivir, está Bujalance , un municipio que a mediados del siglo pasado llegó a tener casi 16.000 habitantes gracias al trabajo en el campo y a la industria textil. Poco más tarde llegaría la emigra",
-      "date": "Tue, 22 Dec 2026 18:36:42 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Ayuntamiento de Talavera aprueba 231 propuestas del PP, Vox y PSOE para mejorar la ciudad",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/talavera/ayuntamiento-talavera-aprueba-231-propuestas-pp-vox-20261222182120-nt.html",
-      "desc": "El Ayuntamiento de Talavera de la Reina (Toledo) ha aprobado este martes un total de 231 propuestas para mejorar la ciudad (100 del Partido Popular, 80 de Vox y 51 del PSOE), en la segunda jornada del debate sobre el estado de la ciudad. Las propuestas se diri",
-      "date": "Tue, 22 Dec 2026 18:21:20 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Un tercer premio muy viajero que «llega con un pan debajo del brazo»",
-      "link": "https://www.abc.es/espana/castilla-leon/tercer-premio-viajero-llega-pan-debajo-brazo-20261222174858-nt.html",
-      "desc": "En la función de Navidad de su sobrino, precisamente con un décimo de lotería como protagonista. Así se enteraba Lorena, cuando en el colegio de San Pedro de Latarce (Valladolid) comenzaba a correr la voz de que «nos había tocado». El número del supermercado d",
-      "date": "Tue, 22 Dec 2026 18:21:14 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Ayuntamiento de Albacete finalizará los trabajos de ampliación del APR13 de Campollano",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/ayuntamiento-albacete-finalizara-trabajos-ampliacion-apr13-campollano-20261222181948-nt.html",
-      "desc": "La sesión plenaria extraordinaria y urgente del Ayuntamiento de Albacete ha aprobado la propuesta de resolución definitiva de la adjudicación del programa de actuación urbanizadora del APR-13 'Campollano Sur' del Plan General de Ordenación Urbana de Albacete y",
-      "date": "Tue, 22 Dec 2026 18:19:48 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El último baile de un Congreso sanchista",
-      "link": "https://www.abc.es/espana/ultimo-baile-congreso-sanchista-20261222180735-nt.html",
-      "desc": "La última reunión de la Diputación Permanente, cada legislatura, esconde un aire contradictorio. Más si se celebra un día antes de la constitución de las nuevas Cortes y más si tras la esquina aguarda un cambio de Gobierno. La nostalgia por un presente endeble",
-      "date": "Tue, 22 Dec 2026 18:07:35 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Toledo premia nueve proyectos para transformar las calles del Casco Histórico con elementos colgantes",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/toledo-premia-nueve-proyectos-transformar-calles-casco-20261222180313-nt.html",
-      "desc": "El concejal de Urbanismo, Florentino Delgado, ha entregado este martes los premios del Concurso Elementos Colgantes, enmarcado en la iniciativa 'Toledo, Ciudad Creativa', en un acto celebrado en el patio acristalado del Ayuntamiento de Toledo. El certamen ha c",
-      "date": "Tue, 22 Dec 2026 18:06:37 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La Junta y ADEL Sierra Norte impulsan 1,7 millones en inversiones y crean 20 nuevos empleos en la comarca",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/junta-adel-sierra-norte-impulsan-millones-inversiones-20261222175937-nt.html",
-      "desc": "El Gobierno de Castilla-La Mancha y la Asociación para el Desarrollo Local de la Sierra Norte de Guadalajara (ADEL Sierra Norte) han formalizado este martes los 41 contratos de las tres convocatorias de ayudas LEADER de 2026 , que permitirán movilizar más de 1",
-      "date": "Tue, 22 Dec 2026 17:59:37 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Feijóo alaba «el compromiso con la libertad» de Álvarez de Toledo para ser una «gran» presidenta del Congreso",
-      "link": "https://www.abc.es/espana/feijoo-alaba-compromiso-libertad-alvarez-toledo-gran-20261222175708-nt.html",
-      "desc": "«Cayetana Álvarez de Toledo tiene la brillantez, los valores y el compromiso con la libertad necesarios para ser una gran presidenta del Congreso». Estas han sido las palabras del líder del Partido Popular, Alberto Núñez Feijóo, sobre el reciente nombramiento ",
-      "date": "Tue, 22 Dec 2026 17:57:08 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Mañueco da por demostrado que no tiene «nada que ver» con la trama eólica: «Mi honestidad y honorabilidad están fuera de duda»",
-      "link": "https://www.abc.es/espana/castilla-leon/manueco-demostrado-ver-trama-eolica-honestidad-honorabilidad-20261222175458-nt.html",
-      "desc": "El presidente de la Junta de Castilla y León, Alfonso Fernández Mañueco, ha insistido en que la justicia ha demostrado que ni él ni el Gobierno que dirige tienen «nada que ver» con la denominada 'Trama Eólica' a través de la que se ha condenado a 15 años de cá",
-      "date": "Tue, 22 Dec 2026 17:54:59 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La Junta teme que los pueblos de Castilla y León conserven sus paradas de autobús, pero pierdan conexiones",
-      "link": "https://www.abc.es/espana/castilla-leon/junta-teme-pueblos-castilla-leon-conserven-paradas-20261222174303-nt.html",
-      "desc": "Que un pueblo conserve su parada de autobús sobre el papel no garantiza que sus vecinos puedan seguir desplazándose con la misma frecuencia ni que, para llegar a su destino, puedan hacerlo sin necesidad de un transbordo. Es una de las cuestiones que más preocu",
-      "date": "Tue, 22 Dec 2026 17:43:03 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El 11076, el Gordo de la Lotería de Navidad, deja 800 millones de euros en Aranda de Duero",
-      "link": "https://www.lavanguardia.com/loterias/20261222/11714688/loteria-navidad-2026-el-gordo-comprobar-numeros-en-directo.html",
-      "desc": "Comprobar los décimos premiados del sorteo de El Gordo de Navidad",
-      "date": "22 Dec 2026 16:43:58 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Condenado a diez años de prisión el médico de Maradona por la muerte del futbolista",
-      "link": "https://www.lavanguardia.com/deportes/futbol/20261222/11715109/condenado-medico-maradona-diez-anos-muerte.html",
-      "desc": "El tribunal dicta penas de entre tres y diez años de cárcel para los seis profesionales sanitarios juzgados por el fallecimiento del argentino en noviembre del 2020",
-      "date": "22 Dec 2026 16:42:35 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
       "title": "El Gobierno en funciones prorroga el impuesto a la banca con los apoyos de Junts y el PNV",
       "link": "https://www.lavanguardia.com/economia/20261222/11714820/gobierno-funciones-prorroga-impuesto-banca-apoyos-junts-pnv.html",
       "desc": "Se aprueban también la ampliación de los permisos de nacimiento y duelo, la actualización de las pensiones conforme a la inflación, la regulación de los créditos rápidos y las ayudas al transporte",
       "date": "22 Dec 2026 15:08:09 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Emoción en les Glòries: un lotero reparte 1,2 millones seis meses después de abrir",
-      "link": "https://www.lavanguardia.com/loterias/20261222/11715020/emocion-administracion-loteria-glories-reparte-1-2-millones-seis-meses-abrir.html",
-      "desc": "El responsable del local, El local, bautizado como Las Ninfas, ha vendido un billete (diez décimos) del segundo premio, se quedó sin trabajo por la Covid y el hijo “le montó” el negocio",
-      "date": "22 Dec 2026 14:28:13 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Después de 25 años, un bar de Montcada reparte millones",
-      "link": "https://www.lavanguardia.com/loterias/20261222/11714966/25-anos-bar-montcada-reparte-millones.html",
-      "desc": "El bar Punto de Encuentro vende varias de las 60 series del número 54.028 de la Administración número 2 de Ripollet",
-      "date": "22 Dec 2026 14:16:09 +0100",
       "source": "La Vanguardia",
       "color": "#8e44ad",
       "feedId": "LaVanguardia",
