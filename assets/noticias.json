@@ -1,7 +1,67 @@
 {
-  "updated": "2026-12-24T23:52:39Z",
+  "updated": "2026-12-25T04:20:27Z",
   "count": 24,
   "items": [
+    {
+      "title": "Mensaje de calma a «un país enfadado»",
+      "link": "https://www.abc.es/espana/casa-real/ignacio-camacho-mensaje-calma-pais-enfadado-20261225015751-nt.html",
+      "desc": "En el año de Adamuz y de Urda, de la invasión de Ceuta, de los fuegos forestales y del incendio político de una crispación elevada por las elecciones a un grado de paroxismo colectivo, el Rey ha pedido a los españoles que sosieguen su espíritu. Que relajen esa",
+      "date": "Fri, 25 Dec 2026 01:57:51 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La pesadilla en auge para apartamentos turísticos: cancelaciones de estancias de hasta un mes a última hora",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/alicante/pesadilla-auge-apartamentos-turisticos-cancelaciones-estancias-mes-20261225014725-nt.html",
+      "desc": "Los empresarios de apartamentos turísticos se enfrentan a un problema que va a más y se convierte por momentos en una verdadera pesadilla: cancelaciones de reservas de última hora, algunas de hasta un mes de estancia. «La flexibilidad facilita y alienta que la",
+      "date": "Fri, 25 Dec 2026 01:47:25 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Casi 30 años cuidando el reloj de la Puerta del Sol: «Estamos pendientes de que todo el mundo pueda comerse las uvas tranquilos»",
+      "link": "https://www.abc.es/espana/madrid/anos-cuidando-reloj-puerta-sol-vigilamos-reloj-20261225014408-nt.html",
+      "desc": "Cuando millones de españoles miren al reloj de la Puerta del Sol para despedir 2026, tres hombres estarán pendientes de que cada segundo transcurra como debe. Mientras en todo el país se preparan las uvas y las copas esperan el brindis, Jesús Emilio López-Terr",
+      "date": "Fri, 25 Dec 2026 01:44:08 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Carne de caza española, manjar en Europa, pero desconocida en el país: «La disfrutan nuestros vecinos»",
+      "link": "https://www.abc.es/espana/extremadura/carne-caza-espanola-manjar-europa-desconocida-pais-20261225014003-nt.html",
+      "desc": "La carne de caza afronta, desde hace años, una enorme paradoja: España la produce, transforma y exporta a buena parte de Europa, pero todavía cuesta encontrarla en los supermercados y en las cocinas españolas. Mientras en países como Alemania, Francia o Italia",
+      "date": "Fri, 25 Dec 2026 01:40:03 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Estefanía Molina: «Cuando los 'boomers' ya no estén, España verá una pobreza real»",
+      "link": "https://www.abc.es/espana/estefania-molina-boomers-espana-vera-pobreza-real-20261225013745-nt.html",
+      "desc": "Estefanía Molina (Igualada, 1991) reivindica en todo momento la «socialdemocracia, el Estado del bienestar y la clase media fuerte». Estos tres pilares de la sociedad, según defiende, prometían una vida mejor para miles de jóvenes de familias humildes a cambio",
+      "date": "Fri, 25 Dec 2026 01:37:45 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Las exigencias de los jóvenes al próximo Gobierno: vivienda y control migratorio",
+      "link": "https://www.abc.es/espana/jovenes-desaprueban-mandato-sanchez-depositan-confianza-pp-20261225013631-nt.html",
+      "desc": "La movilización histórica registrada en las elecciones generales del 29N , con una participación cercana al 80 por ciento, refleja la insatisfacción de una parte importante de la sociedad española hacia el Gobierno en funciones. Entre los sectores más implicad",
+      "date": "Fri, 25 Dec 2026 01:36:31 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
     {
       "title": "Primera Navidad sin Clint",
       "link": "https://www.lavanguardia.com/opinion/20261225/11716334/primera-navidad-clint.html",
@@ -180,66 +240,6 @@
       "source": "La Vanguardia",
       "color": "#8e44ad",
       "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Un día espléndido de migas y reencuentros en la 'Tardebuena' de Toledo",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/dia-esplendido-migas-reencuentros-tardebuena-toledo-20261224162728-nt.html",
-      "desc": "El sol y el buen tiempo han puesto este jueves el mejor acompañamiento a una de las tradiciones más queridas de la Navidad toledana. Las migas de Nochebuena han vuelto a llenar las calles de la ciudad de ambiente festivo, música, cañas y, sobre todo, reencuent",
-      "date": "Thu, 24 Dec 2026 16:27:29 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Alfonso Valle, cardiólogo, sobre las comidas de Navidad: «El exceso de sodio en embutidos, aperitivos o alimentos procesados puede elevar la tensión arterial»",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/alfonso-valle-cardiologo-sobre-comidas-navidad-exceso-20261224150000-nt.html",
-      "desc": "Las celebraciones navideñas suponen un periodo de encuentros familiares, cambios en las rutinas y comidas copiosas que, aunque forman parte de estas fechas señaladas, pueden incrementar el riesgo de sufrir problemas cardiovasculares, especialmente en personas ",
-      "date": "Thu, 24 Dec 2026 15:17:08 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Sierra Nevada abre diez kilómetros de pistas esquiables en Nochebuena y recupera telesillas",
-      "link": "https://www.abc.es/espana/andalucia/granada/sierra-nevada-abre-diez-kilometros-pistas-esquiables-20261224151622-nts.html",
-      "desc": "Sierra Nevada ha recuperado este jueves la pista de El Río, una de las más emblemáticas de la estación granadina, después de que el pasado martes tuviera que cerrar por los fuertes vientos. La apertura permite además mejorar el tránsito de esquiadores entre el",
-      "date": "Thu, 24 Dec 2026 15:16:22 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Un incendio en un aparato de aire acondicionado obliga a desalojar un bloque en Vista Alegre en Córdoba",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/incendio-aparato-aire-acondicionado-obliga-desalojar-bloque-20261224151129-nts.html",
-      "desc": "Efectivos del Servicio de Extinción de Incendios y Salvamento del Ayuntamiento de Córdoba han sofocado este jueves, 24 de diciembre, un incendio que se había declarado sobre las 13.30 horas en la zona de Vista Alegre . Según informan desde el parque central, v",
-      "date": "Thu, 24 Dec 2026 15:11:54 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Hallan un cadáver en un edificio abandonado en llamas en un pueblo de Huelva",
-      "link": "https://www.abc.es/espana/andalucia/huelva/hallan-cadaver-edificio-abandonado-llamas-pueblo-huelva-20261224145229-nts.html",
-      "desc": "Una persona ha sido hallada muerta este jueves, 24 de diciembre, en el interior de una nave que se encontraba ardiendo en el municipio de La Palma del Condado (Huelva). El incendio se ha declarado en un edificio abandonado situado frente a la estación de tren,",
-      "date": "Thu, 24 Dec 2026 14:52:29 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "De secretario de Companys a candidato de Fraga, las dos vidas de Josep Antoni Trabal",
-      "link": "https://www.abc.es/espana/cataluna/secretario-companys-candidato-fraga-dos-vidas-josep-20261224142015-nt.html",
-      "desc": "El médico Josep Antoni Trabal i Sans (1896-1980) abandonó ERC por la izquierda y acabó su vida defendiendo posiciones claramente conservadoras. En septiembre de 1936, en plena Guerra Civil, consideró que ERC, que había contribuido a fundar cinco años antes, se",
-      "date": "Thu, 24 Dec 2026 14:52:10 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
       "caso": "other"
     }
   ]
