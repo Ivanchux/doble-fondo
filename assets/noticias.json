@@ -1,7 +1,157 @@
 {
-  "updated": "2026-12-26T18:35:52Z",
+  "updated": "2026-12-26T23:19:50Z",
   "count": 24,
   "items": [
+    {
+      "title": "Díaz-Canel asegura que no habrá “rendición, ni sorpresas” en Cuba tras las amenazas de EE.UU.",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717355/diaz-canel-asegura-habra-rendicion-sorpresas-cuba-amenazas-ee-uu.html",
+      "desc": "El presidente cubano señaló que las agresiones desde Washington así como la “especulación sobre el futuro de la nación”, se abordan “con inteligencia y serenidad”",
+      "date": "26 Dec 2026 23:21:13 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Netanyahu clama contra el Gobierno israelí ante sus seguidores, que se enfrentan a la policía",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717347/netanyahu-clama-gobierno-israeli-seguidores-enfrentan-policia.html",
+      "desc": "Cientos de manifestantes rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes, lanzaron pirotecnia y prendieron fuegos",
+      "date": "26 Dec 2026 22:02:37 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Israel ataca al jefe de Estado Mayor de Hizbulah en la periferia sur de Beirut",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717345/israel-dice-matado-jefe-mayor-hizbula.html",
+      "desc": "Bilal Abu Isa se encontraba en un apartamento en Monte Líbano que usaba como escondite",
+      "date": "26 Dec 2026 21:56:54 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Illa advierte a Feijóo que reforzará el autogobierno catalán",
+      "link": "https://www.abc.es/espana/cataluna/illa-advierte-feijoo-reforzara-autogobierno-catalan-20261226210551-nt.html",
+      "desc": "El presidente de la Generalitat de Cataluña, Salvador Illa, ha pronunciado hoy, día de San Esteban, su tercer mensaje de Navidad desde que está al frente del ejecutivo autonómico enviando un mensaje, en la línea de lo que viene defendiendo, al próximo gobierno",
+      "date": "Sat, 26 Dec 2026 21:05:51 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Illa aboga por reforzar el autogobierno y el catalán",
+      "link": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html",
+      "desc": "El president de la Generalitat envía un mensaje de optimismo y defiende la “prosperidad compartida”",
+      "date": "26 Dec 2026 21:05:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Siete días",
+      "link": "https://www.abc.es/espana/castilla-leon/ana-pedrero-siete-20261226204346-nt.html",
+      "desc": "Hay un territorio extraño, casi suspendido en el calendario, que se abre entre los últimos villancicos de Nochebuena y antes de brindar por lo que aún no existe. Siete días. Una semana entre el milagro tierno del Dios Niño que llega y el año que muere; nuevas ",
+      "date": "Sat, 26 Dec 2026 20:43:46 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Descarrila un símbolo",
+      "link": "https://www.abc.es/espana/castilla-leon/descarrila-simbolo-20261225204322-nt.html",
+      "desc": "Si me preguntan qué es lo que más pena me ha dado del año, qué acontecimiento es de lamentar entre otros muchos, aquello que sabemos que nos marca y nos condiciona, puedo decirles que el deterioro del tren. Quizá haya sido más desoladora la inasequibilidad de ",
+      "date": "Sat, 26 Dec 2026 20:43:22 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Un hombre mata a puñaladas a su esposa y tres de sus hijos en Florida",
+      "link": "https://www.lavanguardia.com/sucesos/20261226/11717281/hombre-mata-mujer-tres-ninos-domicilio-florida.html",
+      "desc": "El hombre apuñaló hasta la muerte a los cuatro fallecidos, hirió a dos menores más y trató de quitarse la vida",
+      "date": "26 Dec 2026 20:18:43 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "La vida después del Córdoba CF: del salto a Primera de Requena a los goles de Adrián Fuentes en Mallorca",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/vida-despues-cordoba-salto-primera-requena-goles-20261226201639-nts.html",
+      "desc": "El Córdoba CF se ha acostumbrado esta temporada a encontrarse viejos conocidos al otro lado del campo. Desde el estreno liguero en El Plantío ante el Burgos de Ignasi Vilarrasa hasta la visita del Real Oviedo de Jacobo González a El Arcángel, el conjunto de Iv",
+      "date": "Sat, 26 Dec 2026 20:16:40 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "«4 Noches en Tánger», un documental que retrata la cara más solidaria de la Iglesia en Marruecos",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/noches-tanger-documental-retrata-cara-solidaria-iglesia-20261226202906-nt.html",
+      "desc": "Los periodistas de Radiotelevisión Diocesana de Toledo David García y Silvia Almenara ya no son los mismos desde que regresaron este verano de Marruecos. Son los autores de «4 Noches en Tánger», un trabajo de cuatro capítulos que retrata la cara más solidaria ",
+      "date": "Sat, 26 Dec 2026 19:58:01 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Dos heridos tras caerle una piedra de un edificio en Santa Marta de Tormes (Salamanca)",
+      "link": "https://www.abc.es/espana/castilla-leon/dos-heridos-tras-caerle-piedra-edificio-santa-20261226195616-nt.html",
+      "desc": "Dos personas han resultado heridas este sábado al caerles encima un trozo de piedra de un edificio en la localidad de Santa Marta de Tormes (Salamanca), según ha informado el servicio de emergencias 1-1-2 en Castilla y León. Los heridos son un varón y una muje",
+      "date": "Sat, 26 Dec 2026 19:56:17 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Muere un hombre de unos 85 años tras ser atropellado por un camión en Villamorico (León)",
+      "link": "https://www.abc.es/espana/castilla-leon/muere-hombre-anos-tras-atropellado-camion-villamorico-20261226194513-nt.html",
+      "desc": "Un hombre de unos 85 años ha fallecido este sábado tras ser atropellado por un camión en la calle Bodegas, en Villamorico (León), según ha informado el servicio de emergencias de Castilla y León en un comunicado. Poco antes de las seis de la tarde, el 1-1-2 ha",
+      "date": "Sat, 26 Dec 2026 19:45:13 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Galicia llevará la promoción de los hábitos saludables a las aulas",
+      "link": "https://www.abc.es/espana/galicia/galicia-llevara-promocion-habitos-saludables-aulas-20261226194012-nt.html",
+      "desc": "La Xunta ha anunciado que pondrá en marcha la Rede Galega de Escolas Promotoras de Saúde, una iniciativa que busca incorporar la promoción de los hábitos saludables a la actividad cotidiana de los centros educativos gallegos. El proyecto, impulsado conjuntamen",
+      "date": "Sat, 26 Dec 2026 19:40:13 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Soledad (100 años), la vecina más longeva de un pueblo de Almería: «Me siento muy feliz y me sigue gustando bailar y cantar»",
+      "link": "https://www.abc.es/espana/andalucia/almeria/soledad-100-anos-vecina-longeva-pueblo-almeria-20261226193945-nts.html",
+      "desc": "Soledad González tiene «100 años y pico» y es la vecina más longeva de Alhama , un pequeño pueblo de Almería , en el que se ha ganado el afecto de todos los vecinos y al que regresó hace una década tras pasar la mayor parte de su vida al otro lado del Atlántic",
+      "date": "Sat, 26 Dec 2026 19:39:46 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Martínez pide que el PSCL tenga «voz» dentro del nuevo Partido Socialista para que la España interior «no sea la gran olvidada»",
+      "link": "https://www.abc.es/espana/castilla-leon/martinez-pide-pscl-voz-dentro-nuevo-partido-20261226192614-nt.html",
+      "desc": "El secretario general del PSOE de Castilla y León, Carlos Martínez, ha pedido, de cara al futuro del Partido Socialista, que la organización autonómica tenga «voz propia» dentro de la formación política para que la «España de interior» no sea la «gran olvidada",
+      "date": "Sat, 26 Dec 2026 19:28:04 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
     {
       "title": "Los Delinqüentes regresan a Galicia después de 15 años",
       "link": "https://www.abc.es/espana/galicia/delinquentes-regresan-galicia-despues-anos-20261226191932-nt.html",
@@ -87,156 +237,6 @@
       "link": "https://www.abc.es/espana/comunidad-valenciana/dos-detenidos-protesta-antimilitarista-inauguracion-expojove-valencia-20261226175148-nt.html",
       "desc": "Agentes de la Policía Nacional han detenido a dos personas -una mujer de 43 y un hombre de 57 años- en una protesta antimilitarista celebrada este sábado durante la inauguración Expojove, según han confirmado fuentes de la investigación y de la Policía Naciona",
       "date": "Sat, 26 Dec 2026 17:51:49 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Casi cuento de Navidad",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/cuento-navidad-20261226174514-nt.html",
-      "desc": "¡Qué hermosos fueron aquellos días! No eran pareja. Eran novios. Durante muchos años recordarían de vez en cuando aquellas tardes de las raras esperas interminables cuando cualquiera de los dos, por alguna razón imprevista del retraso de su cita, se veían obli",
-      "date": "Sat, 26 Dec 2026 17:45:14 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Baños navideños, calor extremo y conflictos marcan las imágenes del día",
-      "link": "https://www.lavanguardia.com/fotos/20261226/11717199/banos-navidenos-calor-extremo-conflictos-marcan-imagenes-dia.html",
-      "desc": "El calor inusual en Barcelona y Brasil y&nbsp; las protestas en Bangladesh en&nbsp; una jornada de contrastes.",
-      "date": "26 Dec 2026 17:34:45 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "La Junta destina 1,17 millones a la Universidad de Córdoba para contratar a nueve investigadores",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/junta-destina-117-millones-universidad-cordoba-contratar-20261226173404-nts.html",
-      "desc": "La Universidad de Córdoba (UCO) recibirá 1,17 millones de euros en ayudas de la Junta de Andalucía para contratar a nueve investigadores , dentro de una convocatoria autonómica que ha concedido un total de 19,98 millones a 22 entidades para incorporar a 162 jó",
-      "date": "Sat, 26 Dec 2026 17:34:04 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "gen"
-    },
-    {
-      "title": "Un choque entre dos coches acaba con un anciano atropellado mientras esperaba en una parada de autobús",
-      "link": "https://www.abc.es/espana/madrid/choque-dos-coches-acaba-anciano-atropellado-esperaba-20261226173240-nt.html",
-      "desc": "Un hombre de 84 años resultó este sábado herido potencialmente grave tras ser atropellado por un coche que había chocado contra otro a la altura del número 48 de la avenida de Pío XII, en Madrid. Según informó una portavoz de Emergencias Madrid , tras una coli",
-      "date": "Sat, 26 Dec 2026 17:32:40 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La Junta refuerza su compromiso con la puesta en valor de la figura de Pepe Ortega",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/junta-refuerza-compromiso-puesta-valor-figura-pepe-20261226173148-nt.html",
-      "desc": "El Gobierno de Castilla-La Mancha continúa trabajando en la recuperación y difusión del legado artístico y democrático del pintor castellanomanchego José García Ortega, conocido como Pepe Ortega . El viceconsejero de Relaciones Institucionales, Javier Vicario,",
-      "date": "Sat, 26 Dec 2026 17:31:48 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Barcelona vive la noche de Navidad más calurosa en 113 años: 22,6 grados",
-      "link": "https://www.lavanguardia.com/local/barcelona/20261226/11717208/barcelona-vive-noche-navidad-mas-calurosa-ultimos-113-anos-22-6-c.html",
-      "desc": "A las 22:24 horas del 25 de diciembre el Observatori Fabra de Barcelona tomó el registro más alto de todos los días de Navidad anotados en los últimos 113 años",
-      "date": "26 Dec 2026 17:24:12 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Descenso notable de las temperaturas este domingo",
-      "link": "https://www.lavanguardia.com/vida/20261226/11717202/descenso-notable-temperaturas-manana-domingo.html",
-      "desc": "Habrá&nbsp; fuertes rachas de viento en varias comunidades, entre ellas Catalunya",
-      "date": "26 Dec 2026 17:20:41 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "La línea 6 cierra hasta el 4 de enero entre Ciudad Universitaria y Plaza Elíptica",
-      "link": "https://www.abc.es/espana/madrid/linea-cierra-enero-ciudad-universitaria-plaza-eliptica-20261226171522-nt.html",
-      "desc": "Nuevo corte en la línea 6 para preparar la llegada de los trenes sin conductor . Desde este sábado hasta el 4 de enero, los usuarios de Metro de Madrid no podrán hacer uso de a Circular entre las estaciones de Ciudad Universitaria y Plaza Elíptica durante esto",
-      "date": "Sat, 26 Dec 2026 17:15:23 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Isidoro García-Escribano: «No ha habido ni un solo despido en la joyería cordobesa pese a la caída de la producción»",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/isidoro-garciaescribano-solo-despido-joyeria-cordobesa-pese-20261226170258-nts.html",
-      "desc": "El presidente de la Asociación Provincial de Joyeros, Plateros y Relojeros de Córdoba , Isidoro García-Escribano, ha destacado que el sector se encuentra actualmente «en un buen momento» y prevé «cerrar 2026 de forma parecida a 2025 en cuanto a cifra de ventas",
-      "date": "Sat, 26 Dec 2026 17:02:58 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Michelangelo Pistoletto:  «El deseo de saber está presente en mi arte igual que en la ciencia»",
-      "link": "https://www.abc.es/espana/castilla-leon/michelangelo-pistoletto-deseo-saber-presente-arte-igual-20261217164139-nt.html",
-      "desc": "«Las obras que hago no pretenden ser construcciones ni fabricaciones de nuevas ideas, tampoco objetos que me representen para imponerlos e imponerme con ellos a los demás, sino objetos mediante los cuales me libero de algo», dejó escrito Michelangelo Pistolett",
-      "date": "Sat, 26 Dec 2026 16:41:39 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Maldivas tranquiliza a los turistas y matiza el veto a las celebraciones navideñas",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11717195/maldivas-tranquiliza-turistas-matiza-veto-celebraciones-navidenas.html",
-      "desc": "Un comunicado del Ministerio de Asuntos Islámicos del día 21&nbsp;prohibía las exhibiciones públicas de ​símbolos y celebraciones religiosas no islámicas, incluidos los navideños",
-      "date": "26 Dec 2026 16:35:36 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Almería conmemora el 537 aniversario de la toma de la ciudad con el tradicional Día del Pendón",
-      "link": "https://www.abc.es/espana/andalucia/almeria/almeria-conmemora-537-aniversario-toma-ciudad-tradicional-20261226162349-nts.html",
-      "desc": "Almería ha conmemorado este sábado, 26 de diciembre, el 537 aniversario de la toma de la ciudad por los Reyes Católicos con la celebración del tradicional Día del Pendón. Los actos han comenzado a las 8.00 horas con la colocación del estandarte en el balcón de",
-      "date": "Sat, 26 Dec 2026 16:23:49 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Tres ancianos, apuñalados en el Parque Etxebarria de Bilbao",
-      "link": "https://www.abc.es/espana/pais-vasco/tres-ancianos-apunalados-parque-etxebarria-bilbao-20261226154043-nt.html",
-      "desc": "Tres varones ancianos de 81, 86 y 91 años son las víctimas del apuñalamiento registrado en la mañana de este sábado en el Parque Etxebarria de Bilbao, por el que ha sido detenido un individuo de 38 años, según ha informado el Departamento vasco de Seguridad a ",
-      "date": "Sat, 26 Dec 2026 15:41:11 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Estas son las cinco recomendaciones oficiales para proteger los datos bancarios en las compras de Navidad",
-      "link": "https://www.abc.es/espana/andalucia/cinco-recomendaciones-oficiales-proteger-datos-bancarios-compras-20261226153136-nts.html",
-      "desc": "La Junta de Andalucía, a través del Centro de Ciberseguridad de Andalucía (CIAN) de la Agencia Digital de Andalucía (ADA), entidad adscrita a la Consejería de Inteligencia Artificial, Desarrollo Digital y Administración Pública, ha difundido cinco recomendacio",
-      "date": "Sat, 26 Dec 2026 15:31:36 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Muere una mujer en Jaén durante la Nochebuena por un posible escape de gas",
-      "link": "https://www.abc.es/espana/andalucia/jaen/muere-mujer-jaen-nochebuena-posible-escape-gas-20261226150116-nts.html",
-      "desc": "Una mujer de 50 años falleció la noche del jueves, durante la Nochebuena, tras una posible una intoxicación por gases en localidad jiennense de Beas de Segura. Según ha detallado el Servicio de Emergencias 112 Andalucía, aún se desconocen las causas del fallec",
-      "date": "Sat, 26 Dec 2026 15:01:17 +0100",
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
