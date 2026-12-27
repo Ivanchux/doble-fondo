@@ -1,7 +1,157 @@
 {
-  "updated": "2026-12-27T17:43:13Z",
+  "updated": "2026-12-27T21:49:14Z",
   "count": 24,
   "items": [
+    {
+      "title": "2026: entre elecciones, incendios y un broche lotero",
+      "link": "https://www.abc.es/espana/castilla-leon/2026-elecciones-incendios-broche-lotero-20270102221422-nt.html",
+      "desc": "Con doble cita electoral, en marzo autonómicas y en noviembre, adelanto de las generales, 2026 ha sido en Castilla y León un año de marcado carácter político. Doce meses trufados también por las tragedias, con impacto de los dos accidentes de tren, que aunque ",
+      "date": "Sun, 27 Dec 2026 22:14:22 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El candidato de los estudiantes serbios arrasa en las presidenciales, según las proyecciones",
+      "link": "https://www.lavanguardia.com/internacional/20261227/11717798/candidato-estudiantes-serbios-arrasa-presidenciales-primeras-proyecciones.html",
+      "desc": "Radomir Saicic habría ganado este domingo las elecciones con el 83,7 % de los votos",
+      "date": "27 Dec 2026 21:47:41 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "El Museo de Pontevedra recupera la música de hace más de un siglo con un concierto de guitarra clásica",
+      "link": "https://www.abc.es/espana/galicia/concierto-guitarra-museo-pontevedra-20261227213000-nt.html",
+      "desc": "El Museo de Pontevedra despedirá el año recuperando parte del patrimonio musical de la ciudad. El Edificio Castelao acogerá este martes, 29 de diciembre, a las 19.00, un concierto de guitarra clásica a cargo de Eresma Guitar Duo, que interpretará varias compos",
+      "date": "Sun, 27 Dec 2026 21:30:00 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Suspendidas las labores para reflotar la embarcación encallada en Lanzarote tras localizar una fisura en la proa",
+      "link": "https://www.abc.es/espana/canarias/suspendidas-labores-reflotar-embarcacion-encallada-lanzarote-tras-20261227210129-nt.html",
+      "desc": "El barco que permanece encallado en la costa de Playa Honda, en San Bartolomé (Lanzarote) , no ha registrado ningún tipo de vertido de los 1.500 litros de combustible que aloja en su interior. Sin embargo, este domingo se han suspendido las labores para reflot",
+      "date": "Sun, 27 Dec 2026 21:01:29 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El Córdoba Patrimonio recupera la sonrisa en el último partido del año en Vista Alegre a costa del Catgas Energía (5-1)",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-patrimonio-recupera-sonrisa-calor-vista-alegre-20261227200944-nts.html",
+      "desc": "El Córdoba Patrimonio de la Humanidad volvió a la senda de la victoria para cerrar con una sonrisa el año en Vista Alegre. El conjunto blanquiverde impuso su ley ante el Catgas Energía Santa Coloma (5-1) en un duelo en el que los pupilos de David Fernández gol",
+      "date": "Sun, 27 Dec 2026 20:09:44 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El Córdoba CF vuelve a la acción tras el parón navideño con el Andorra como primera prueba de un exigente mes de enero",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-vuelve-accion-tras-paron-navideno-andorra-20261227200038-nts.html",
+      "desc": "Se acabaron las vacaciones para el Córdoba CF. Después de ocho días de descanso, la plantilla blanquiverde está citada este lunes para retomar la actividad con la vista puesta en un inicio de año en el que tendrá la oportunidad de ponerle la guinda a una prime",
+      "date": "Sun, 27 Dec 2026 20:00:38 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Un accidente con tres vehículos deja un muerto y dos hospitalizados en Almodóvar del Río",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/accidente-tres-vehiculos-deja-muerto-dos-hospitalizados-20261227195708-nts.html",
+      "desc": "Una persona ha fallecido en un accidente de tráfico con tres vehículos implicados en la localidad cordobesa de Almodóvar del Río en la tarde de este domingo. Según informa el 1-1-2 , perteneciente a la Agencia de Emergencias de Andalucía, adscrita a la Conseje",
+      "date": "Sun, 27 Dec 2026 19:57:08 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Cerca de 9.000 Papás Noel sobre ruedas toman las calles de Vigo",
+      "link": "https://www.abc.es/espana/galicia/cerca-9000-papas-noel-sobre-ruedas-toman-20261227195601-nt.html",
+      "desc": "Ni siquiera el aplazamiento de la cita hasta después de Navidad ha restado fuerza a una de las estampas más singulares de las fiestas viguesas. Entre 8.000 y 9.000 motos, según las estimaciones de la organización, han recorrido este domingo las calles de la ci",
+      "date": "Sun, 27 Dec 2026 19:56:01 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Zayas de Torre (Soria) recrea con 4.500 figuras de Playmobil la vida de sus 492 vecinos de hace un siglo",
+      "link": "https://www.abc.es/espana/castilla-leon/zayas-torre-soria-recrea-4500-figuras-playmobil-20261227195231-nt.html",
+      "desc": "Una familia de Zayas de Torre, pedanía soriana de Langa de Duero en la que apenas residen 15 personas entre semana, ha recreado con 4.500 figuras de Playmobil cómo era la vida en la localidad en 1920, cuando alcanzó su máximo de población, con 492 habitantes. ",
+      "date": "Sun, 27 Dec 2026 19:52:31 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La comunidad internacional se moviliza ante un posible ataque de EE.UU. a Cuba",
+      "link": "https://www.lavanguardia.com/internacional/20261227/11717771/comunidad-internacional-moviliza-posible-ataque-ee-uu-cuba.html",
+      "desc": "Legisladores estadounidenses, incluidos republicanos, llaman a Trump a no invadir la isla",
+      "date": "27 Dec 2026 19:51:28 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Jessica Ábalos, gaditana viviendo en Lille: «La vivienda aquí es mucho más barata que en Cádiz, pago 500 euros menos y me incluye el agua y la calefacción»",
+      "link": "https://www.abc.es/espana/andalucia/cadiz/jessica-abalos-gaditana-viviendo-lille-vivienda-barata-20261227195042-nts.html",
+      "desc": "Jessica Ábalos se marchó de Chiclana de la Frontera para pasar solo tres meses en Lille mientras hacía su doctorado en Biomedicina y Biomoléculas. Han pasado dos años y medio y sigue allí, en una ciudad del norte de Francia pegada a la frontera con Bélgica, co",
+      "date": "Sun, 27 Dec 2026 19:50:42 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El asombro renovado ante Claudio Rodríguez",
+      "link": "https://www.abc.es/espana/castilla-leon/asombro-renovado-ante-claudio-rodriguez-20261216190802-nt.html",
+      "desc": "Del Duero de su Zamora natal —el río «Duradero», «fundador de ciudades»— al Cantábrico del Zarautz, el agua fluye por los versos de Claudio Rodríguez. «Santa Teresa siempre decía que se pasaba muchas horas y días contemplando lo que es el agua, y es precisamen",
+      "date": "Sun, 27 Dec 2026 19:08:02 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Un incendio en un edificio en la calle Montera obliga a desalojar a diez personas",
+      "link": "https://www.abc.es/espana/madrid/incendio-edificio-calle-montera-obliga-desalojar-diez-20261227190555-nt.html",
+      "desc": "Los Bomberos de Madrid han extinguido un incendio declarado esta tarde en el cuarto de contadores de un edificio de oficinas en la céntrica calle de Montera, de donde una decena personas han tenido que ser evacuadas y un total de once han sido atendidas de car",
+      "date": "Sun, 27 Dec 2026 19:05:56 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Tres incendios en viviendas dejan cinco afectados por inhalación de humo",
+      "link": "https://www.abc.es/espana/galicia/tres-incendios-viviendas-dejan-cinco-afectados-inhalacion-20261227185954-nt.html",
+      "desc": "Tres incendios declarados en sendos inmuebles de Galicia entre la tarde del sábado y la madrugada de este domingo se han saldado con cinco personas afectadas por inhalación de humo, cuatro de ellas evacuadas por los servicios sanitarios, y el desalojo de varia",
+      "date": "Sun, 27 Dec 2026 18:59:55 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Un informe señala que la Fuerza Aérea de EE.UU. no estaba preparada para atacar Irán",
+      "link": "https://www.lavanguardia.com/internacional/20261227/11717741/informe-senala-fuerza-aerea-ee-uu-preparada-atacar-iran.html",
+      "desc": "El estudio identificó deficiencias que lastraron los primeros 40 días del conflicto y señala vulnerabilidades en un enfrentamiento militar ante un rival más capaz",
+      "date": "27 Dec 2026 18:42:55 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
     {
       "title": "Dónde ver gratis en televisión y online el Barça - Real Madrid de baloncesto y a qué hora se juega el Clásico de Liga ACB hoy",
       "link": "https://www.abc.es/espana/cataluna/donde-ver-gratis-television-online-barca-real-madrid-baloncesto-20261227173100-nt.html",
@@ -87,156 +237,6 @@
       "link": "https://www.lavanguardia.com/internacional/20261227/11717708/soldados-israelies-matan-nina-11-anos-gaza-volvia-escuela.html",
       "desc": "Otros dos palestinos han fallecido este domingo por fuego israelí, entre ellos un adolescente de 16 años",
       "date": "27 Dec 2026 17:40:33 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Madrid renueva la plaza de las Cortes: nuevos bancos, más vegetación y la firma de Cervantes",
-      "link": "https://www.abc.es/espana/madrid/madrid-renueva-plaza-cortes-nuevos-bancos-vegetacion-20261227173839-nt.html",
-      "desc": "La plaza de las Cortes estrena imagen tras una intervención municipal destinada a mejorar su aspecto, accesibilidad, seguridad y calidad estancial. El Ayuntamiento de Madrid ha concluido las obras, que han contado con una inversión de 348.000 euros y ponen fin",
-      "date": "Sun, 27 Dec 2026 17:38:40 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Los empresarios de Cuenca negocian para promover sus productos con influencers chinos",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/empresarios-cuenca-negocian-promover-productos-influencers-chinos-20261227173250-nt.html",
-      "desc": "La Confederación de Empresarios de Cuenca, a través de su proyecto Invierte en Cuenca, ha mantenido un encuentro con el Consejo Chino para el Fomento del Comercio Internacional con el fin de potenciar la presencia de productos conquenses en este mercado. En es",
-      "date": "Sun, 27 Dec 2026 17:32:50 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El arzobispo de Toledo bendice el nuevo Jardín de la Sagrada Familia en Valparaíso",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/arzobispo-toledo-bendice-nuevo-jardin-sagrada-familia-20261227170752-nt.html",
-      "desc": "El arzobispo de Toledo, Francisco Cerro Chaves, bendijo este domingo, coincidiendo con la festividad de la Sagrada Familia, el nuevo Jardín de la Sagrada Familia, impulsado por la parroquia de Santa Beatriz de Silva en el barrio de Valparaíso. La celebración r",
-      "date": "Sun, 27 Dec 2026 17:07:53 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Córdoba registra 73 robos en viviendas cada mes, más de dos al día",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-registra-robos-viviendas-mes-dos-dia-20261227164537-nts.html",
-      "desc": "Córdoba registra una media de 73 robos en viviendas cada mes . Dicho de otra manera, más de dos domicilios son asaltados cada día en la provincia. Entre enero y septiembre de 2026 se contabilizaron 658 robos con fuerza en domicilios , según los datos del Minis",
-      "date": "Sun, 27 Dec 2026 16:45:37 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Cajasol Coto Córdoba cierra el año en puestos de descenso y sin encontrar remedio a su crisis ante Coviran Granada (82-65)",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/cajasol-coto-cordoba-cierra-ano-puestos-descenso-20261227153153-nts.html",
-      "desc": "El Cajasol Coto Córdoba despidió el 2026 con un sabor de boca bien distinto al que dejó en sus primeros compases de la temporada al concluir en puestos de descenso a Segunda FEB. Apenas cuatro minutos duró la ilusión del conjunto blanquiverde por poner fin a s",
-      "date": "Sun, 27 Dec 2026 15:31:53 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Muere el ex concejal de Barcelona Manuel Gómez Acosta a los 77 años",
-      "link": "https://www.abc.es/espana/cataluna/muere-concejal-barcelona-manuel-gomez-acosta-anos-20261227151538-nt.html",
-      "desc": "Manuel Gómez Acosta ha fallecido este sábado en Barcelona a los 77 años de edad. Gómez Acosta fue concejal del PSUC en el Ayuntamiento de Barcelona entre 1982 y 1983. Su fallecimiento, avanzado anoche por 'Crónica Global', ha sido confirmado hoy por CC.OO., si",
-      "date": "Sun, 27 Dec 2026 15:15:39 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Detenida la mujer del guardia civil apuñalado en Pontevedra",
-      "link": "https://www.lavanguardia.com/sucesos/20261227/11717663/detenida-mujer-guardia-civil-apunalado-poio-pontevedra.html",
-      "desc": "La víctima fue localizada inconsciente y ensangrentada en el portal del colegio Las Doroteas de Pontevedra",
-      "date": "27 Dec 2026 15:14:22 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Albacete y Toledo, dos equipos con objetivos deportivos diferentes",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/deportes/albacete-toledo-dos-equipos-objetivos-deportivos-diferentes-20261227151022-nt.html",
-      "desc": "El deporte de la canasta llega a este descanso navideño para los dos clubes masculinos de la región que militan en las categorías más altas a nivel español. De esta manera, el Bueno Arenas Albacete Basket ha despedido el año 2026 con un partido disputado este ",
-      "date": "Sun, 27 Dec 2026 15:10:22 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Castilla-La Mancha Inclusiva Cocemfe logra 365 inserciones laborales y llega a más de 175 zonas rurales",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/castillala-mancha-inclusiva-cocemfe-logra-365-inserciones-20261227145823-nt.html",
-      "desc": "Castilla-La Mancha Inclusiva Cocemfe cierra 2026 habiendo logrado 365 inserciones laborales , atendido a 1.325 personas con discapacidad y gestionado 618 ofertas de empleo, consolidando su labor de intermediación entre las personas demandantes de empleo y el t",
-      "date": "Sun, 27 Dec 2026 14:58:24 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Descubren en el Cerro del Sol, junto a la Alhambra, restos que de un posible palacio nazarí",
-      "link": "https://www.abc.es/espana/andalucia/granada/descubren-cerro-sol-junto-alhambra-restos-posible-20261227144857-nts.html",
-      "desc": "La Alhambra, uno de los principales monumentos de Andalucía, aún tiene secretos por desvelar. Las excavaciones arqueológicas impulsadas en el Cerro del Sol por el Patronato de la Alhambra y Generalife de Granada, dependiente de la Consejería de Cultura, Patrim",
-      "date": "Sun, 27 Dec 2026 14:48:57 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El gobernador del Banco de Israel, Amir Yaron, anuncia su dimisión",
-      "link": "https://www.lavanguardia.com/economia/20261227/11717656/gobernador-banco-israel-amir-yaron-anuncia-dimision.html",
-      "desc": "Su segundo mandato debía concluir en diciembre de 2028, por lo que su renuncia supone una salida anticipada de dos años",
-      "date": "27 Dec 2026 14:26:48 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Los exámenes de valenciano de la JQCV mejoran sus resultados en 2026: aprueba el 36,8 % de los aspirantes",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/examenes-valenciano-jqcv-mejoran-resultados-2026-solo-20261227141629-nt.html",
-      "desc": "La Generalitat Valenciana destaca la mejora de los resultados de los exámenes de valenciano en 2026 de la Junta Qualificadora de Coneixements de València, con más aspirantes presentados y un mayor porcentaje de aprobados respecto a años anteriores. Así lo ha i",
-      "date": "Sun, 27 Dec 2026 14:16:29 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Colegio de Médicos de Toledo destina 20.900 euros a ayudas solidarias en 2026",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/colegio-medicos-toledo-destina-20900-euros-ayudas-20261227141558-nt.html",
-      "desc": "El Colegio Oficial de Médicos de Toledo destinará este año 20.900 euros a su programa 'Colegio Solidario' , con el que cada año apoya proyectos sociales, de solidaridad y de cooperación de entidades que trabajan con colectivos vulnerables o en riesgo de exclus",
-      "date": "Sun, 27 Dec 2026 14:15:59 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Leyendas de la Torre de la Malmuerta de Córdoba: de un crimen por celos a un duelo de Góngora",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/leyendas-torre-malmuerta-cordoba-crimen-celos-duelo-20261227140402-nts.html",
-      "desc": "Al de final de Ollerías, con un pie en el barrio de Santa Marina , se levanta, tras más de seis siglos, la Torre de la Malmuerta de Córdoba, una imponente construcción vinculada al trazado de la muralla de la Axerquía, entre las antiguas puertas del Rincón y d",
-      "date": "Sun, 27 Dec 2026 14:04:02 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Eisenkot tiene al enemigo en casa",
-      "link": "https://www.lavanguardia.com/internacional/20261227/11717614/eisenkot-enemigo-casa.html",
-      "desc": "Las protestas contra el nuevo gobierno israelí desatan la violencia interna mientras continúa la guerra en Líbano&nbsp;",
-      "date": "27 Dec 2026 13:56:01 +0100",
       "source": "La Vanguardia",
       "color": "#8e44ad",
       "feedId": "LaVanguardia",
