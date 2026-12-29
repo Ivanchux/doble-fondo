@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-28T20:33:43Z",
+  "updated": "2026-12-29T04:06:06Z",
   "count": 24,
   "items": [
+    {
+      "title": "Libertad para el padre que mató al logopeda de su hijo en Valencia seis meses después del crimen",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/libertad-padre-mato-logopeda-hijo-valencia-seis-20261229040000-nt.html",
+      "desc": "La Sección Segunda de la Audiencia Provincial de Valencia ha acordado la puesta en libertad provisional, bajo fianza de 20.000 euros, del padre investigado por la muerte violenta del logopeda de su hijo en Valencia, al que presuntamente asesinó, según su relat",
+      "date": "Tue, 29 Dec 2026 01:38:22 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Las víctimas de Bejís plantan cara a Renfe: piden sentarla como responsable civil y no como perjudicada",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/victimas-bejis-plantan-cara-renfe-piden-sentarla-20261229013405-nt.html",
+      "desc": "La instrucción judicial del tren afectado por el incendio de Bejís ha entrado en un terreno de fuerte fricción procesal. Varias de las víctimas que viajaban en aquel convoy el 16 de agosto de 2022 han presentado sendos escritos ante la Sección Civil y de Instr",
+      "date": "Tue, 29 Dec 2026 01:34:05 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Una antigua megafábrica de Villaverde se transformará en un barrio de más de 2.200 pisos",
+      "link": "https://www.abc.es/espana/madrid/antigua-megafabrica-villaverde-transformara-nuevo-barrio-22000-20261229012147-nt.html",
+      "desc": "La antigua fábrica de Standard Eléctrica de Villaverde fue inaugurada por Francisco Franco en 1964, durante una época en la que el régimen promovía la industrialización regional como parte de sus planes de desarrollo, algo que la compañía española decidió apro",
+      "date": "Tue, 29 Dec 2026 01:21:47 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "'Madrid-Beijing', puente al óleo entre dos capitales imperiales",
+      "link": "https://www.abc.es/espana/madrid/madridbeijing-puente-oleo-dos-capitales-imperiales-20261229012141-nt.html",
+      "desc": "Paisajes ancestrales, palacios de leyenda, escenas cotidianas de un pasado remoto y otras imágenes evocadoras de una larga historia de civilización compartida protagonizan la exposición que este miércoles se inaugura en el Centro Cultural Casa de Vacas del Par",
+      "date": "Tue, 29 Dec 2026 01:21:41 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Vox busca un candidato para Cibeles que pise los barrios y haga «buena dupla» con Moñino",
+      "link": "https://www.abc.es/espana/madrid/vox-busca-candidato-cibeles-pise-barrios-haga-20261229012131-nt.html",
+      "desc": "Se busca candidato de Vox para el Ayuntamiento de Madrid. El elegido, o elegida, deberá cumplir sí o sí algunos requisitos: «Que tenga ganas de currar, de pisar los barrios, y no de figurar. Que no vaya de estrella ni sea un 'outsider' y que sea leal al partid",
+      "date": "Tue, 29 Dec 2026 01:21:31 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Un cubano no ha votado jamás",
+      "link": "https://www.lavanguardia.com/opinion/20261229/11718377/cubano-votado.html",
+      "desc": "Franco y la extrema izquierda tienen en común su simpatía por la dictadura cubana",
+      "date": "29 Dec 2026 00:30:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Cuba, ¿libre?",
+      "link": "https://www.lavanguardia.com/opinion/20261229/11718181/cuba-libre.html",
+      "desc": "El ataque de Trump genera en Europa tantas dudas como esperanza entre los cubanos",
+      "date": "29 Dec 2026 00:30:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
+      "link": "https://www.lavanguardia.com/internacional/20261229/11718428/bomba-guerra-ee-uu-bombardea-primera-vez-cuba-triunfo-castrista.html",
+      "desc": "La Casa Blanca usó el argumento de destruir un programa de drones y misiles en el puerto de La Habana",
+      "date": "29 Dec 2026 00:05:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Feijóo ante el ataque a Cuba",
+      "link": "https://www.lavanguardia.com/opinion/20261229/11718443/feijoo-ataque-cuba.html",
+      "desc": "El PP entre la retórica de la defensa del derecho internacional y recomponer vínculos con la Casa Blanca",
+      "date": "29 Dec 2026 00:05:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Última hora de la actualidad política, en directo: ronda de consultas con el Rey, inicio de la legislatura, constitución de las Cortes y negociaciones de PP y Vox para formar Gobierno hoy",
+      "link": "https://www.abc.es/espana/constitucion-cortes-formacion-nuevo-congreso-senado-directo-20261223091839-di.html",
+      "desc": "Sigue en directo la última hora sobre la actualidad política en España, con el inicio de la legislatura, la constitución de las Cortes y las últimas noticias de las negociaciones de PP y Vox para formar nuevo Gobierno hoy, lunes, 28 de diciembre. El Rey se reú",
+      "date": "Mon, 28 Dec 2026 22:50:24 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Nuria Garrido, número cinco del PSOE, renuncia a su acta de concejal en el Ayuntamiento de Toledo",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/nuria-garrido-numero-cinco-psoe-renuncia-acta-20261228212739-nt.html",
+      "desc": "Nuria Garrido, número cinco de la candidatura del PSOE con la que Milagros Tolón concurrió a las elecciones municipales de 2023, ha renunciado a su acta de concejal en el Ayuntamiento de Toledo. La edil ha formalizado su decisión este lunes, a las 16.00 horas,",
+      "date": "Mon, 28 Dec 2026 21:27:39 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "“Viva Cuba libre”, España sale a la calle para protestar contra el ataque de EE.UU. a Cuba",
+      "link": "https://www.lavanguardia.com/politica/20261228/11718429/viva-cuba-libre-espana-sale-calle-protestar-ataque-ee-uu-cuba.html",
+      "desc": "Organizadas por diferentes colectivos vinculados a organizaciones comunistas e internacionalistas",
+      "date": "28 Dec 2026 21:10:52 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
     {
       "title": "Urbanismo ordena parar las obras de Urende Aeropuerto en Córdoba por posibles daños a restos arqueológicos",
       "link": "https://www.abc.es/espana/andalucia/cordoba/urbanismo-ordena-parar-obras-urende-aeropuerto-cordoba-20261228205945-nts.html",
@@ -30,16 +150,6 @@
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "“Donald Trump, terrorista y genocida”, concentración en Barcelona contra el ataque de EE.UU. a Cuba",
-      "link": "https://www.lavanguardia.com/politica/20261228/11718421/donald-trump-terrorista-genocida-concentracion-barcelona-ataque-ee-uu-cuba.html",
-      "desc": "El alcalde de Barcelona condena la ofensiva y ha puesto en valor los estrechos lazos que unen La Habana y la capital catalana",
-      "date": "28 Dec 2026 20:30:57 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
       "caso": "other"
     },
     {
@@ -130,116 +240,6 @@
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Ana Méndez renuncia como candidata del PP a la Alcaldía de Orense",
-      "link": "https://www.abc.es/espana/galicia/ana-mendez-renuncia-candidata-pp-alcaldia-orense-20261228190455-nt.html",
-      "desc": "A cinco meses de las elecciones municipales, el PP se ha quedado sin candidata en la ciudad de Orense. La hasta ahora aspirante y portavoz municipal, Ana Méndez, ha comunicado a las direcciones provincial y autonómica del partido su renuncia a encabezar la pró",
-      "date": "Mon, 28 Dec 2026 19:04:55 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Córdoba CF comienza a preparar la visita del Andorra con Álex Martín, Juan Gutiérrez y Adilson al margen",
-      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-comienza-preparar-visita-andorra-alex-martin-20261228185727-nts.html",
-      "desc": "El Córdoba CF arrancó este lunes en la Ciudad Deportiva la preparación del encuentro ante el Andorra con un efectivo menos en sus filas y las mismas dudas en la parcela defensiva con las que despidió el año competitivo. Bajo esta premisa, el conjunto del Princ",
-      "date": "Mon, 28 Dec 2026 18:57:28 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Detectan varias apuestas del ataque de EE.UU. a Cuba en Polymarket antes de que ocurrieran",
-      "link": "https://www.lavanguardia.com/internacional/20261228/11718381/detectadas-apuestas-ataque-ee-uu-cuba-polymarket-ocurrieran.html",
-      "desc": "Una de las cuentas se creó a apenas dos horas antes de que Donald Trump anunciara la ofensiva",
-      "date": "28 Dec 2026 18:46:47 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Rueda se abre al retorno de emigrantes gallegos tras el ataque militar a Cuba",
-      "link": "https://www.abc.es/espana/galicia/rueda-abre-retorno-emigrantes-gallegos-tras-ataque-20261228184545-nt.html",
-      "desc": "Las reacciones en la Comunidad gallega al ataque a Cuba protagonizado por el Gobierno de Donald Trump no se hicieron esperar. Desde una tierra que guarda una profunda relación con la isla caribeña, el presidente de la Xunta se mostró prudente -aunque tajante-,",
-      "date": "Mon, 28 Dec 2026 18:45:46 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El PP ingresará más de 3,6 millones al año por su mayoría en el Senado y el PSOE recibirá unos 2,08 millones",
-      "link": "https://www.abc.es/espana/pp-ingresara-millones-ano-mayoria-senado-psoe-20261228183049-nt.html",
-      "desc": "El Partido Popular recibirá una subvención por parte del Senado que asciende a los 3,6 millones de euros por ser el grupo parlamentario con mayor número de integrantes en la Cámara Alta, mientras que los socialistas ingresarán unos 2,08 millones de euros aprox",
-      "date": "Mon, 28 Dec 2026 18:30:49 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El Ayuntamiento de Toledo mejora la seguridad vial y peatonal entre el Cristo de la Vega y Circo Romano",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/ayuntamiento-toledo-mejora-seguridad-vial-peatonal-cristo-20261228183017-nt.html",
-      "desc": "El Ayuntamiento de Toledo ha finalizado las obras de mejora de la seguridad vial y peatonal en la intersección de la calle del Circo Romano con el Cristo de la Vega, en el entorno de Venta de Aires , donde se ha construido una pequeña rotonda que permitirá reg",
-      "date": "Mon, 28 Dec 2026 18:30:17 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Un grupo de la Universidad de Sevilla se acerca a las dinámicas sociales en los Dólmenes de Antequera",
-      "link": "https://www.abc.es/espana/andalucia/malaga/grupo-universidad-sevilla-acerca-dinamicas-sociales-dolmenes-20261228182847-nts.html",
-      "desc": "Un equipo internacional de investigación liderado por la Universidad de Sevilla (US) y con participación de especialistas de España, Estados Unidos, Austria y Portugal ha realizado una primera aproximación a las características demográficas, la movilidad y las",
-      "date": "Mon, 28 Dec 2026 18:28:47 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Toledo rectifica y concederá a Van den-Brule el título de Hijo Predilecto",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/toledo-rectifica-concedera-van-denbrule-titulo-hijo-20261228182258-nt.html",
-      "desc": "El Ayuntamiento de Toledo ha rectificado finalmente la distinción que concederá a Alfredo Van den-Brule y Cabrero, que fue alcalde de la ciudad entre 1930 y 1931, y le otorgará el título de Hijo Predilecto de la ciudad, a título póstumo, en reconocimiento a su",
-      "date": "Mon, 28 Dec 2026 18:22:59 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Policía Local, Nacional y Protección Civil de Talavera diseñan el dispositivo para fin de año y Reyes",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/talavera/policia-local-nacional-proteccion-civil-talavera-disenan-20261228181249-nt.html",
-      "desc": "El Ayuntamiento de Talavera de la Reina (Toledo) ha acogido este lunes la reunión de la Junta Local de Seguridad para analizar el dispositivo establecido para el fin de año, con la San Silvestre incluida, y la Cabalgata de Reyes del 5 de enero de 2027. Tras el",
-      "date": "Mon, 28 Dec 2026 18:12:49 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La Junta y WordPress acercan herramientas profesionales de creación web a 45.000 alumnos de la región",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/junta-wordpress-acercan-herramientas-profesionales-creacion-web-20261228181055-nt.html",
-      "desc": "La Junta de Comunidades de Castilla-La Mancha y WordPress.com han firmado un acuerdo de colaboración para impulsar las competencias digitales entre el alumnado de la región. La iniciativa permitirá que 40 centros de Formación Profesional y Escuelas de Arte acc",
-      "date": "Mon, 28 Dec 2026 18:10:55 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Ataque de Estados Unidos a Cuba, en directo | Miles de cubanos protestan en La Habana y Díaz-Canel reivindica su derecho a defenderse",
-      "link": "https://www.lavanguardia.com/internacional/20261228/11717964/eeuu-ataca-cuba-ultima-hora-ataque-militar-trump-diaz-canel-en-directo.html",
-      "desc": "Trump no descarta nuevos bombardeos, mientras La Habana rompe relaciones diplomáticas con Washington y reclama una intervención urgente de la ONU",
-      "date": "28 Dec 2026 14:39:04 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
       "caso": "other"
     }
   ]
