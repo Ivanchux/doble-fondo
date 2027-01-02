@@ -1,7 +1,127 @@
 {
-  "updated": "2027-01-01T21:55:42Z",
+  "updated": "2027-01-02T02:23:58Z",
   "count": 24,
   "items": [
+    {
+      "title": "Los crímenes en domicilios y la violencia de género aúpan los homicidios un 11,4% durante 2026 en Madrid",
+      "link": "https://www.abc.es/espana/madrid/crimenes-domicilios-violencia-genero-aupan-homicidios-114-20270102024528-nt.html",
+      "desc": "La región madrileña ha cerrado 2026 con un repunte, aunque no muy alto, de muertes violentas. En total, 39 homicidios y asesinatos consumados, frente a los 35 que, según recoge la última memoria de la Fiscalía de Madrid , se registraron el año anterior. Esto s",
+      "date": "Sat, 02 Jan 2027 02:45:28 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "De Castellana a Ventas y el metro del futuro: los proyectos que transformarán Madrid en 2027",
+      "link": "https://www.abc.es/espana/madrid/linea-ventas-proyectos-transformaran-madrid-2027-20270102024442-nt.html",
+      "desc": "Madrid encara 2027 con una agenda de obras que cambiará el paisaje de distintos puntos de la región. Después de varios años de trabajo el próximo ejercicio será la culminación de algunos proyectos urbanos más ambiciosos de los últimos tiempos. El Ayuntamiento ",
+      "date": "Sat, 02 Jan 2027 02:44:42 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El 2027 arranca con el juicio contra Begoña Gómez en el horizonte y la imputación del PSOE y Pedro Sánchez en el aire",
+      "link": "https://www.abc.es/espana/2027-arranca-juicio-begona-gomez-horizonte-imputacion-20270102015920-nt.html",
+      "desc": "El PSOE está a punto de salir del Gobierno tras el resultado electoral que dio como triunfador al popular Alberto Núñez Feijóo, pero las investigaciones por casos de corrupción que afectan a quienes estuvieron al lado de Pedro Sánchez durante su liderazgo prot",
+      "date": "Sat, 02 Jan 2027 01:59:20 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "El juez cierra la vía a una intervención de Ábalos o Koldo García en el rescate de Plus Ultra al archivar la causa al letrado Palomero",
+      "link": "https://www.abc.es/espana/juez-cierra-via-intervencion-abalos-koldo-garcia-20270102015915-nt.html",
+      "desc": "",
+      "date": "Sat, 02 Jan 2027 01:59:15 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "zap"
+    },
+    {
+      "title": "La fractura en un feudo socialista recrudece la pugna interna en el PSOE valenciano",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/fractura-feudo-socialista-recrudece-pugna-interna-psoe-20270102015829-nt.html",
+      "desc": "Rara vez las aguas no bajan revueltas en el PSPV-PSOE . Ni siquiera la etapa en la que el partido consiguió arrebatar el poder autonómico al PP, tras veinte años en la oposición, estuvo exenta de marejadas orgánicas que llevaron a Ximo Puig a tener que revalid",
+      "date": "Sat, 02 Jan 2027 01:58:29 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Año 2027: la independencia de Cataluña que siempre está a punto de llegar",
+      "link": "https://www.abc.es/espana/cataluna/ano-2027-independencia-cataluna-siempre-punto-llegar-20261230015817-nt.html",
+      "desc": "El sueño de todo nacionalista es que Cataluña se convierta en un país y, por lo tanto, se separe del conjunto de España. Más allá del método, los líderes independentistas llevan décadas animando a su parroquia con este deseo, que choca con la historia, pero qu",
+      "date": "Sat, 02 Jan 2027 01:58:17 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La izquierda y el independentismo se revuelven contra el museo de Colón de Albiol",
+      "link": "https://www.abc.es/espana/cataluna/izquierda-independentismo-revuelven-museo-colon-albiol-20270102015741-nt.html",
+      "desc": "En un pequeño valle de la sierra de Marina, a escasos kilómetros del centro de Badalona (Barcelona), se levanta una de las joyas del gótico tardío catalán, una gran desconocida en plena área metropolitana de Barcelona. El monasterio de Sant Jeroni de la Murtra",
+      "date": "Sat, 02 Jan 2027 01:57:41 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La boda, Puigdemont y el frente catalán",
+      "link": "https://www.lavanguardia.com/politica/20270102/11720309/boda-puigdemont-frente-catalan.html",
+      "desc": "",
+      "date": "02 Jan 2027 00:05:00 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "Estados Unidos e Israel vuelven a atacar Irán",
+      "link": "https://www.lavanguardia.com/internacional/20270102/11720820/medios-estatales-iranies-informan-explosiones-teheran-mashhad.html",
+      "desc": "Tel Aviv declara el estado de emergencia en todo el país y activa sus defensas aéreas ante los misiles de represalia de Teherán",
+      "date": "02 Jan 2027 00:00:20 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
+    {
+      "title": "La primera bebé del año en Canarias: a las 00.22 horas en Tenerife",
+      "link": "https://www.abc.es/espana/canarias/primera-bebe-ano-canarias-0022-horas-tenerife-20270101231837-nt.html",
+      "desc": "El primer nacimiento del año 2027 registrado en un hospital público de Canarias tuvo lugar en el Hospital Universitario de Canarias (HUC), en Tenerife. Se trata de una niña que nació a las 00:22 horas del día 1 de enero con 3.863 gramos de peso. Respecto al re",
+      "date": "Fri, 01 Jan 2027 23:18:38 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "La Junta invierte en 2026 más de 4,7 millones en obras en centros educativos de Córdoba",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/junta-invierte-2026-millones-obras-centros-educativos-20270101230940-nts.html",
+      "desc": "La Consejería de Educación , a través de la Agencia Pública Andaluza de Educación, ha informado, en un comunicado, de que ha ejecutado en 2026 una inversión en obras en centros educativos públicos de 89,4 millones de euros, lo que representa un incremento del ",
+      "date": "Fri, 01 Jan 2027 23:09:40 +0100",
+      "source": "ABC",
+      "color": "#c0392b",
+      "feedId": "ABC",
+      "caso": "other"
+    },
+    {
+      "title": "Dos vigilantes heridos en Ceuta tras un motín en un centro de acogida de 300 mujeres migrantes",
+      "link": "https://www.lavanguardia.com/politica/20270101/11720733/dos-vigilantes-heridos-ceuta-motin-centro-acogida-300-mujeres-migrantes.html",
+      "desc": "Uno de ellos ha padecido contusiones por varios golpes y otro ha sido mordido en una pierna",
+      "date": "01 Jan 2027 22:37:25 +0100",
+      "source": "La Vanguardia",
+      "color": "#8e44ad",
+      "feedId": "LaVanguardia",
+      "caso": "other"
+    },
     {
       "title": "Canal Sur se cuela en la Navidad de Carlos Alcaraz y su familia",
       "link": "https://www.abc.es/espana/andalucia/canal-sur-cuela-navidad-carlos-alcaraz-20270101212720-nts.html",
@@ -83,7 +203,7 @@
       "caso": "other"
     },
     {
-      "title": "Declarado un incendio forestal en un paraje de Vélez de Benaudalla, en Granada",
+      "title": "Bomberos del Infoca trabajan en un incendio forestal declarado en Vélez de Benaudalla, en Granada",
       "link": "https://www.abc.es/espana/andalucia/granada/declarado-incendio-forestal-paraje-velez-benaudalla-granada-20270101201430-nts.html",
       "desc": "Efectivos del Infoca tratan de controlar un incendio forestal declarado este viernes en el paraje Lagos, situado en el municipio granadino de Vélez de Benaudalla. Por el momento hay desplegados en la zona nueve grupos de bomberos forestales, un agente medioamb",
       "date": "Fri, 01 Jan 2027 20:14:30 +0100",
@@ -120,126 +240,6 @@
       "source": "ABC",
       "color": "#c0392b",
       "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Los Mossos controlan los accesos a una 'rave' a las afueras de la Granja d'Escarp (Lérida)",
-      "link": "https://www.abc.es/espana/cataluna/mossos-controlan-accesos-rave-afueras-granja-descarp-20270101192205-nt.html",
-      "desc": "Los Mossos d'Esquadra controlan este viernes los accesos a una 'rave' no autorizada que se celebra en una zona alejada del núcleo urbano de La Granja d'Escarp ( Lérida) sin que se haya registrado ningún altercado ni activado ningún requerimiento vinculado a la",
-      "date": "Fri, 01 Jan 2027 19:22:05 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Cuba dice que los drones en la instalación militar bombardeada eran estrictamente para la defensa",
-      "link": "https://www.lavanguardia.com/internacional/20270101/11720610/cuba-dice-drones-instalacion-militar-bombardeada-estrictamente-defensa.html",
-      "desc": "Trump declaró que los ataques tenían como objetivo eliminar el “programa de drones y misiles ofensivos”&nbsp;",
-      "date": "01 Jan 2027 19:13:03 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
-      "caso": "other"
-    },
-    {
-      "title": "Una de las profesoras expedientadas en Santiago editó y difundió el vídeo de los alumnos con la bandera independentista gallega",
-      "link": "https://www.abc.es/espana/galicia/profesoras-expedientadas-santiago-edito-difundio-video-alumnos-20270101191010-nt.html",
-      "desc": "Puede que las dos profesoras del IES Antonio Fraguas de Santiago de Compostela expedientadas por la Xunta desconociesen en un principio lo que tenían preparado sus alumnos. Sin embargo, al menos en el caso de una de las docentes, su implicación fue muy directa",
-      "date": "Fri, 01 Jan 2027 19:10:10 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Interceptan un dron que volaba ilegalmente entre viviendas en el espacio protegido de Melilla",
-      "link": "https://www.abc.es/espana/andalucia/interceptan-dron-volaba-ilegalmente-viviendas-espacio-protegido-20270101190047-nts.html",
-      "desc": "La Policía Nacional ha interceptado y denunciado en Melilla el vuelo de un dron que, sin contar con los permisos que se exige en la ciudad autónoma por contar con espacio aéreo protegido, sobrevolaba una zona residencial. Era el barrio de La Hispanidad, donde ",
-      "date": "Fri, 01 Jan 2027 19:00:47 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Castilla-La Mancha llevará 33 funciones de teatro gratuitas a los pueblos afectados por la despoblación",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/castillala-mancha-llevara-funciones-teatro-gratuitas-pueblos-20270101185151-nt.html",
-      "desc": "La Federación de Grupos Aficionados de Teatro de Castilla-La Mancha (Feteaclm), con la financiación de la Consejería de Educación, Cultura y Deportes de la Junta de Comunidades, ha puesto en marcha una nueva edición del programa ' Aficiona-T 2027 : dinamizació",
-      "date": "Fri, 01 Jan 2027 18:51:51 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "2027 empieza en Madrid con rebajas fiscales y subidas del agua y los taxis",
-      "link": "https://www.abc.es/espana/madrid/2027-empieza-madrid-rebajas-fiscales-subidas-agua-20270101184111-nt.html",
-      "desc": "En lo que afecta al bolsillo, 2027 ha traído a los madrileños varias rebajas fiscales: será más barato, al menos para los menores de 40 años , comprar una vivienda. Pero también se ahorrarán unos euros los residentes en la capital, que pagarán el IBI mínimo le",
-      "date": "Fri, 01 Jan 2027 18:42:35 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "La borrasca Eric azotará este sábado Albacete, Cuenca y Guadalajara con fuertes vientos",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/borrasca-eric-azotara-sabado-albacete-cuenca-guadalajara-20270101183924-nt.html",
-      "desc": "El paso de la borrasca Eric ha llevado a la Agencia Estatal de Meteorología (Aemet) a activar avisos amarillos por fuertes rachas de viento para este sábado, 2 de enero, en las provincias de Albacete, Cuenca y Guadalajara. Los avisos afectan a siete comarcas d",
-      "date": "Fri, 01 Jan 2027 18:39:24 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "El calendario laboral de 2027 en Andalucía: tres fines de semana largos y dos oportunidades de superpuente en otoño",
-      "link": "https://www.abc.es/espana/andalucia/calendario-laboral-2027-andalucia-tres-fines-semana-20270101183231-nts.html",
-      "desc": "Andalucía ha estrenado 2027 con un calendario laboral con tres fines de semana largos asegurados y dos oportunidades de escapada larga en otoño, según el decreto que aprobó el Consejo de Gobierno de la Junta de Andalucía. Los tres primeros coinciden con el lun",
-      "date": "Fri, 01 Jan 2027 18:32:31 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Torrijos renovará su estación de autobuses con una sala de espera y aseos adaptados",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/torrijos-renovara-estacion-autobuses-sala-espera-aseos-20270101183047-nt.html",
-      "desc": "El Ayuntamiento de Torrijos (Toledo) acometerá una reforma interior parcial de la estación de autobuses para modernizar el edificio y ofrecer un servicio más cómodo, funcional y accesible a los viajeros que utilizan diariamente el transporte público. El proyec",
-      "date": "Fri, 01 Jan 2027 18:30:47 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Los Carochos llenan las calles de Riofrío de Aliste (Zamora) de simbología, tradición ancestral y caos festivos",
-      "link": "https://www.abc.es/espana/castilla-leon/carochos-llenan-calles-riofrio-aliste-zamora-simbologia-20270101174119-nt.html",
-      "desc": "Riofrío de Aliste (Zamora) llenaba de nuevo el día de Año Nuevo, como cada primer día de enero, sus calles para dar la bienvenida a la obisparra de Los Carochos, figura con la que mantiene en pleno auge una de las mascaradas de invierno más conocidas de la pro",
-      "date": "Fri, 01 Jan 2027 17:41:41 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Villaseca de la Sagra estrena un documental sobre los 25 años del Alfarero de Oro",
-      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/villaseca-sagra-estrena-documental-sobre-anos-alfarero-20270101173923-nt.html",
-      "desc": "El Ayuntamiento de Villaseca de la Sagra (Toledo) ha estrenado en su página web y en sus redes sociales el documental '25 años del Alfarero de Oro' , una producción audiovisual que recorre la trayectoria de uno de los certámenes más reconocidos del panorama ta",
-      "date": "Fri, 01 Jan 2027 17:39:23 +0100",
-      "source": "ABC",
-      "color": "#c0392b",
-      "feedId": "ABC",
-      "caso": "other"
-    },
-    {
-      "title": "Anthropic revisará sus prácticas de datos tras los últimos ataques",
-      "link": "https://www.lavanguardia.com/vida/20270101/11720575/anthropic-revisara-practicas-datos-ultimos-ataques.html",
-      "desc": "EE.UU. insiste en revisar con urgencia la criptografía de la red para hacer frente a la amenaza de la inteligencia artificial",
-      "date": "01 Jan 2027 17:19:29 +0100",
-      "source": "La Vanguardia",
-      "color": "#8e44ad",
-      "feedId": "LaVanguardia",
       "caso": "other"
     }
   ]
